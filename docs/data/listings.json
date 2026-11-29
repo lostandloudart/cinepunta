@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:05:23.946Z",
+  "generatedAt": "2026-11-29T01:16:52.022Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-11-28T20:05:23.946Z",
+      "updatedAt": "2026-11-29T01:16:52.022Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-11-28T20:05:23.946Z",
+      "updatedAt": "2026-11-29T01:16:52.022Z",
       "ok": true
     }
   ],
@@ -80,48 +80,76 @@
       }
     },
     {
-      "id": "life-82a7b1f5-e785-11f1-a4cc-12b3fcdc08e7",
+      "id": "life-82b8bdd3-e785-11f1-a4cc-12b3fcdc08e7",
       "title": "HECHIZO: BIENVENIDOS A HEXE",
       "genre": "Animada",
-      "poster": "posters/life-82a7b1f5-e785-11f1-a4cc-12b3fcdc08e7.jpg",
+      "poster": "posters/life-82b8bdd3-e785-11f1-a4cc-12b3fcdc08e7.jpg",
       "trailer": "https://www.youtube.com/watch?v=_WfrtLldxTY",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/hechizo-bienvenidos-a-hexe?complex=Punta+del+Este",
       "sessions": [
         {
           "date": "2026-11-29",
-          "time": "16:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2de9f7e2-e786-11f1-a4cc-12b3fcdc08e7"
+          "time": "14:15",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f5d03ca5-e785-11f1-a4cc-12b3fcdc08e7"
         },
         {
-          "date": "2026-12-01",
-          "time": "16:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2debe7ba-e786-11f1-a4cc-12b3fcdc08e7"
+          "date": "2026-11-29",
+          "time": "16:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b10d962f-e785-11f1-a4cc-12b3fcdc08e7"
         },
         {
-          "date": "2026-12-02",
-          "time": "16:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2decc7a6-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "19:15",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=95900a03-e785-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "time": "19:15",
           "format": "4D Español",
           "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9e113cbd-e785-11f1-a4cc-12b3fcdc08e7"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9e11b78a-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "16:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b10e13e3-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:15",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9e1226ee-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "16:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b10e9f6a-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "19:15",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9e12a37e-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "16:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b10f1fb5-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:15",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9e13117d-e785-11f1-a4cc-12b3fcdc08e7"
         },
         {
           "date": "2026-11-29",
@@ -297,13 +325,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/puedes-verlo-todo?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-11-28",
-          "time": "21:15",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b9222587-e784-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
           "date": "2026-11-29",
           "time": "21:15",
           "format": "VIP 2D Subtitulada",
@@ -357,13 +378,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-11-28",
-          "time": "18:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb046ff-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
           "date": "2026-11-29",
           "time": "15:50",
           "format": "2D Español",
@@ -411,27 +425,6 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb2d0a5-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "18:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb046ff-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "21:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3f7ef1d6-e785-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "21:50",
-          "format": "4D Subtitulada",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=4e81917d-e785-11f1-a4cc-12b3fcdc08e7"
         },
         {
           "date": "2026-11-29",
@@ -567,13 +560,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/yo-soy-rocky?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-11-28",
-          "time": "21:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12e22b8e-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
           "date": "2026-11-29",
           "time": "21:30",
           "format": "2D Subtitulada",
@@ -621,76 +607,69 @@
       }
     },
     {
-      "id": "life-41d2b0ba-66b4-11f1-b5cd-12b3fcdc08e7",
+      "id": "life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7",
       "title": "LA NUEVA FOCKER",
       "genre": "Comedia",
-      "poster": "posters/life-41d2b0ba-66b4-11f1-b5cd-12b3fcdc08e7.jpg",
+      "poster": "posters/life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7.jpg",
       "trailer": "https://www.youtube.com/watch?v=8W5FZbNpt20",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/la-nueva-focker?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-11-28",
-          "time": "21:45",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcae690c-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
           "date": "2026-11-29",
-          "time": "21:45",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcaffb9c-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:45",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcb088d4-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "21:45",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcb10050-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "21:45",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcb16542-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-28",
           "time": "17:15",
           "format": "2D Español",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78ad4ff0-e787-11f1-a4cc-12b3fcdc08e7"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78add7c0-e787-11f1-a4cc-12b3fcdc08e7"
         },
         {
-          "date": "2026-11-28",
-          "time": "19:00",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8e15e628-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "time": "19:30",
           "format": "2D Español",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b06fed-e787-11f1-a4cc-12b3fcdc08e7"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b0f511-e787-11f1-a4cc-12b3fcdc08e7"
         },
         {
-          "date": "2026-11-28",
-          "time": "21:45",
-          "format": "2D Subtitulada",
+          "date": "2026-11-30",
+          "time": "17:15",
+          "format": "2D Español",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcae690c-e786-11f1-a4cc-12b3fcdc08e7"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78ae6a52-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:30",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b1758c-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "17:15",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78af18a6-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "19:30",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b35ba7-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "17:15",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78afb49b-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:30",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b463b5-e787-11f1-a4cc-12b3fcdc08e7"
         },
         {
           "date": "2026-11-29",
@@ -863,270 +842,6 @@
       }
     },
     {
-      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "genre": "Animación",
-      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
-      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "metadata": {
-        "duration": 110,
-        "classification": "Apta + 6",
-        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-26",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:45",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        }
-      ]
-    },
-    {
-      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
-      "title": "Los Juegos del Hambre Amanece Cosecha",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
-      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
-      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "metadata": {
-        "duration": 160,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-18",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:25",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        }
-      ]
-    },
-    {
-      "id": "este-52052b24-a30a-49e9-8a97-884387d0feea",
-      "title": "Puedes Verlo Todo",
-      "genre": "Documental",
-      "poster": "posters/este-52052b24-a30a-49e9-8a97-884387d0feea.jpg",
-      "trailer": "https://www.youtube.com/watch?v=Nr1pg0RjVLI",
-      "summary": "Treinta y cuatro días antes de que la envíen a prisión, la notoria fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de un delincuente enigmático se convierte en un alucinante viaje de tres años hacia el abismo.",
-      "metadata": {
-        "duration": 175,
-        "classification": "Apta + 15",
-        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-26",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/52052b24-a30a-49e9-8a97-884387d0feea/puedes-verlo-todo",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "18:40",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:40",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:40",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "18:40",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "18:40",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        }
-      ]
-    },
-    {
       "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
       "title": "La Nueva Focker",
       "genre": "Comedia",
@@ -1146,18 +861,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
       "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
         {
           "date": "2026-11-29",
           "time": "14:20",
@@ -1233,54 +936,160 @@
       ]
     },
     {
-      "id": "este-c4ca7e12-7b35-43c2-90fb-135679f7e27f",
-      "title": "La Casa",
-      "genre": "Comedia Dramática",
-      "poster": "posters/este-c4ca7e12-7b35-43c2-90fb-135679f7e27f.jpg",
-      "trailer": "https://www.youtube.com/watch?v=20B0K5FX4kE",
-      "summary": "Después de muchos años trabajando para una empresa multinacional, Hugo Vaca es despedido y debe enfrentar la dura realidad del mercado laboral. Al borde de la desesperación, conecta a través de un amigo con un grupo de inversionistas que ofrecen comprar su casa, valorada en un millón de dólares, por 50 por ciento de su valor pero con derecho a usarla hasta que muera. Acorralado por la realidad, acepta el trato, pero las cosas terminan por complicarse mucho más de lo que esperaba.",
+      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "genre": "Animación",
+      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
+      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "metadata": {
         "duration": 110,
-        "classification": "Apta + 15",
-        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
+        "classification": "Apta + 6",
+        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
         "directors": [],
         "cast": [],
-        "releaseDate": "2026-10-15",
+        "releaseDate": "2026-11-26",
         "originalTitle": "",
         "language": ""
       },
       "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/c4ca7e12-7b35-43c2-90fb-135679f7e27f/la-casa",
+      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
       "sessions": [
         {
-          "date": "2026-11-28",
-          "time": "22:10",
+          "date": "2026-11-29",
+          "time": "14:45",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-11-29",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-11-29",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        }
+      ]
+    },
+    {
+      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
+      "title": "Los Juegos del Hambre Amanece Cosecha",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
+      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "metadata": {
+        "duration": 160,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-18",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
+      "sessions": [
+        {
+          "date": "2026-11-29",
+          "time": "15:25",
           "format": "2D Esp",
           "room": "SALA 4"
         },
         {
           "date": "2026-11-29",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 4"
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-11-29",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
         },
         {
           "date": "2026-11-30",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 4"
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
         },
         {
           "date": "2026-12-01",
-          "time": "22:10",
+          "time": "15:55",
           "format": "2D Esp",
-          "room": "SALA 4"
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
         },
         {
           "date": "2026-12-02",
-          "time": "22:10",
+          "time": "15:55",
           "format": "2D Esp",
-          "room": "SALA 4"
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
         }
       ]
     },
@@ -1319,6 +1128,122 @@
         {
           "date": "2026-12-02",
           "time": "16:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
+      "id": "este-52052b24-a30a-49e9-8a97-884387d0feea",
+      "title": "Puedes Verlo Todo",
+      "genre": "Documental",
+      "poster": "posters/este-52052b24-a30a-49e9-8a97-884387d0feea.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Nr1pg0RjVLI",
+      "summary": "Treinta y cuatro días antes de que la envíen a prisión, la notoria fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de un delincuente enigmático se convierte en un alucinante viaje de tres años hacia el abismo.",
+      "metadata": {
+        "duration": 175,
+        "classification": "Apta + 15",
+        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-26",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/52052b24-a30a-49e9-8a97-884387d0feea/puedes-verlo-todo",
+      "sessions": [
+        {
+          "date": "2026-11-29",
+          "time": "18:40",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-11-29",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "18:40",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "18:40",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:40",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        }
+      ]
+    },
+    {
+      "id": "este-c4ca7e12-7b35-43c2-90fb-135679f7e27f",
+      "title": "La Casa",
+      "genre": "Comedia Dramática",
+      "poster": "posters/este-c4ca7e12-7b35-43c2-90fb-135679f7e27f.jpg",
+      "trailer": "https://www.youtube.com/watch?v=20B0K5FX4kE",
+      "summary": "Después de muchos años trabajando para una empresa multinacional, Hugo Vaca es despedido y debe enfrentar la dura realidad del mercado laboral. Al borde de la desesperación, conecta a través de un amigo con un grupo de inversionistas que ofrecen comprar su casa, valorada en un millón de dólares, por 50 por ciento de su valor pero con derecho a usarla hasta que muera. Acorralado por la realidad, acepta el trato, pero las cosas terminan por complicarse mucho más de lo que esperaba.",
+      "metadata": {
+        "duration": 110,
+        "classification": "Apta + 15",
+        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-10-15",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/c4ca7e12-7b35-43c2-90fb-135679f7e27f/la-casa",
+      "sessions": [
+        {
+          "date": "2026-11-29",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "22:10",
           "format": "2D Esp",
           "room": "SALA 4"
         }
