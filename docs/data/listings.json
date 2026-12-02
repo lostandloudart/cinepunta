@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:07:50.009Z",
+  "generatedAt": "2026-12-02T13:54:24.389Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-01T16:07:50.009Z",
+      "updatedAt": "2026-12-02T13:54:24.389Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-01T16:07:50.009Z",
+      "updatedAt": "2026-12-02T13:54:24.389Z",
       "ok": true
     }
   ],
@@ -47,11 +47,95 @@
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=02cd4717-eaa9-11f1-a4cc-12b3fcdc08e7"
         },
         {
+          "date": "2026-12-04",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=141438f8-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14157692-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14162bd2-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1416d9cd-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:00",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14177ff3-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14182612-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
           "date": "2026-12-03",
           "time": "19:00",
           "format": "2D Subtitulada",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=02cd4717-eaa9-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=141438f8-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14157692-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14162bd2-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1416d9cd-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:00",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14177ff3-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=14182612-ed0f-11f1-8772-026b70720c6d"
         }
       ],
       "summary": "El reestreno más esperado del año ya tiene nombre: “Spider-Man: Un Nuevo (Nuevo) Día” regresa a la pantalla grande con una versión extendida y nuevas sorpresas para los fans. Han pasado cuatro años desde que Peter Parker borró su existencia de la mente de todos los que amaba, y desde entonces vive solo, sin nombre, sin historia, siendo Spider-Man a tiempo completo en una Nueva York que ya no lo recuerda. Pero cuando un extraño patrón de crímenes comienza a sacudir la ciudad y una amenaza sin precedentes aparece en escena, el nuevo centro de su vida deja de ser el aislamiento para convertirse en la prueba más dura que ha enfrentado jamás, incluso para su propio cuerpo. Utilizá nuestras promos de cine habituales (2x1 Brou, Antel, Anda y Pronto o 50% de descuento con BBVA) y vivilo en la pantalla grande.",
@@ -73,6 +157,633 @@
       }
     },
     {
+      "id": "life-b9535902-dc86-11f1-a4cc-12b3fcdc08e7",
+      "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+      "genre": "Acción",
+      "poster": "posters/life-b9535902-dc86-11f1-a4cc-12b3fcdc08e7.jpg",
+      "trailer": "https://www.youtube.com/watch?v=AfPkrHV3JfY",
+      "source": "life",
+      "url": "https://www.lifecinemas.com.uy/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha?complex=Punta+del+Este",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "15:50",
+          "format": "2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e482390b-e786-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb2d0a5-e786-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "22:00",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3e809f35-edb0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203b74cf-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203c73ec-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203d1701-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203dc04a-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203f15b6-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "15:50",
+          "format": "2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e482390b-e786-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb2d0a5-e786-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "21:50",
+          "format": "2D Subtitulada",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3f8483b1-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "21:50",
+          "format": "4D Subtitulada",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=4e834859-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "21:20",
+          "format": "2D Subtitulada",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c97b8ab-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "21:20",
+          "format": "4D Subtitulada",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9a7e470d-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "22:00",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3e809f35-edb0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:20",
+          "format": "2D Subtitulada",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c987530-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:20",
+          "format": "4D Subtitulada",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9a7f47cd-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203b74cf-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:20",
+          "format": "2D Subtitulada",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c99111f-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:20",
+          "format": "4D Subtitulada",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9a801453-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203c73ec-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:20",
+          "format": "2D Subtitulada",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c99ad26-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:20",
+          "format": "4D Subtitulada",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9a81093f-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203d1701-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:20",
+          "format": "2D Subtitulada",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c9a4089-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:20",
+          "format": "4D Subtitulada",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9a824744-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203dc04a-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:20",
+          "format": "2D Subtitulada",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c9b6232-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:20",
+          "format": "4D Subtitulada",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9a83a22d-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203f15b6-ed0f-11f1-8772-026b70720c6d"
+        }
+      ],
+      "summary": "Es día de cosecha en el Distrito 12 y el nombre que se escucha es el de Haymitch Abernathy. Con apenas 16 años, es arrancado de su familia y de Lenore Dove, la chica que ama, para competir en los 50º Juegos del Hambre, la edición más cruel de todas. Veinticuatro años antes de Katniss, esta es la historia de cómo un chico del Distrito 12 se transformó en el mentor que ya conocemos. Un estreno que llega a LIFE Cinemas para que lo vivas en pantalla grande. Mirá los horarios de cine en la cartelera de cines LIFE y disfrutá las funciones en Montevideo (Tres Cruces y Cultural Alfabeta), Canelones (Costa Urbana Shopping) y Maldonado (Punta Shopping). Tenés entradas 2x1 con Antel, BROU, Anda y Pronto y 50% de descuento con BBVA.",
+      "metadata": {
+        "duration": 159,
+        "classification": "AM 12",
+        "classificationDescription": "",
+        "originalTitle": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
+        "releaseDate": "2026-11-19",
+        "language": "Inglés",
+        "directors": [
+          "Francis Lawrence"
+        ],
+        "cast": [
+          "Joseph Zada",
+          "Elle Fanning",
+          "Mckenna Grace"
+        ]
+      }
+    },
+    {
+      "id": "life-5225c392-ab9e-11f1-9fd4-12b3fcdc08e7",
+      "title": "YO SOY ROCKY",
+      "genre": "Drama",
+      "poster": "posters/life-5225c392-ab9e-11f1-9fd4-12b3fcdc08e7.jpg",
+      "trailer": "https://www.youtube.com/watch?v=KVDVxnGFoSY",
+      "source": "life",
+      "url": "https://www.lifecinemas.com.uy/pelicula/yo-soy-rocky?complex=Punta+del+Este",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12e61075-e786-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "19:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afc74d07-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "19:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afcac315-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afcc0a8e-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afccec2c-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afcde1af-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afd02286-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afd0ebc2-ed0f-11f1-8772-026b70720c6d"
+        }
+      ],
+      "summary": "Sylvester Stallone era un actor sin dinero y sin gran experiencia. Su forma de hablar y la parálisis parcial de su rostro le cerraban las puertas, así que decidió crear su propia oportunidad y escribió la historia de un boxeador desconocido que se enfrenta al campeón del mundo. Cuando los estudios se interesaron, él rechazó vender el guión y se aferró a ser el protagonista. Este estreno llega a cines LIFE para contarte la verdadera lucha detrás del nacimiento de Rocky, a 50 años de aquel clásico.  Dirigida por Peter Farrelly, el director de Green Book, la película tuvo su estreno mundial en el Festival de Toronto, y lo más elogiado de las primeras reseñas es el trabajo de Anthony Ippolito como el joven Stallone. Mirá los horarios en la cartelera de cine. 2x1 en entradas con Antel, BROU, Anda y Pronto o 50% de descuento con BBVA.",
+      "metadata": {
+        "duration": 127,
+        "classification": "AM 9",
+        "classificationDescription": "",
+        "originalTitle": "I PLAY ROCKY",
+        "releaseDate": "2026-11-19",
+        "language": "Inglés",
+        "directors": [
+          "Peter Farrelly"
+        ],
+        "cast": [
+          "Anthony Ippolito",
+          "AnnaSophia Robb",
+          "Matt Dillon"
+        ]
+      }
+    },
+    {
+      "id": "life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7",
+      "title": "LA NUEVA FOCKER",
+      "genre": "Comedia",
+      "poster": "posters/life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7.jpg",
+      "trailer": "https://www.youtube.com/watch?v=8W5FZbNpt20",
+      "source": "life",
+      "url": "https://www.lifecinemas.com.uy/pelicula/la-nueva-focker?complex=Punta+del+Este",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "17:15",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78afb49b-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:30",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b463b5-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "17:15",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78afb49b-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:00",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8e1b0d64-e786-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:30",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b463b5-e787-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "21:45",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcb16542-e786-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f58e943-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "19:15",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7d264e29-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f599ddd-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "19:15",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7d274a5a-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f5a3267-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:15",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7d2801a0-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f5ac951-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:15",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7d28d71f-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f5b6274-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:15",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7d299427-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:45",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f5bebdc-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "19:00",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7d2a43d2-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f5c7891-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:15",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7d2bb7a5-ed0f-11f1-8772-026b70720c6d"
+        }
+      ],
+      "summary": "Pasaron diez años y los papeles se invirtieron: Greg Focker enfrenta su mayor desafío, ser el suegro. Cuando su hijo Henry anuncia su compromiso, Greg intenta ser el patriarca comprensivo que nunca tuvo. Pero la relación de Henry con Olivia, interpretada por Ariana Grande, llega a alterar los equilibrios de la familia, y la presión despierta sus inseguridades. Sin darse cuenta, Greg termina recurriendo a las tácticas de espionaje y paranoia que aprendió del mismísimo Jack Byrnes. Un estreno lleno de caos familiar que llega a LIFE Cinemas con Ben Stiller y Robert De Niro de vuelta en sus papeles más queridos. Mirá los horarios de cine y comprá tus entradass con 2x1 Brou, Antel, Anda y Pronto o 50% OFF con BBVA. ",
+      "metadata": {
+        "duration": 105,
+        "classification": "APTA ",
+        "classificationDescription": "",
+        "originalTitle": "FOCKER-IN-LAW",
+        "releaseDate": "2026-11-24",
+        "language": "Inglés",
+        "directors": [
+          "John Hamburg"
+        ],
+        "cast": [
+          "Ben Stiller",
+          "Robert De Niro",
+          "Ariana Grande"
+        ]
+      }
+    },
+    {
+      "id": "life-8a10333b-5e70-11f0-bea3-12e51ed71713",
+      "title": "EL GATO CON SOMBRERO",
+      "genre": "Animada",
+      "poster": "posters/life-8a10333b-5e70-11f0-bea3-12e51ed71713.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Xl1bNwQNtUo",
+      "source": "life",
+      "url": "https://www.lifecinemas.com.uy/pelicula/el-gato-con-sombrero?complex=Punta+del+Este",
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab4601f1-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab46e8d4-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "14:35",
+          "format": "2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0ebc8402-edc0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab47794f-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "14:35",
+          "format": "2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=16602e22-edc0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1735084f-eaa9-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab48bca5-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab49d2d5-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab4601f1-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab46e8d4-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "14:35",
+          "format": "2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0ebc8402-edc0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab47794f-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "14:35",
+          "format": "2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=16602e22-edc0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1735084f-eaa9-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab48bca5-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:20",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab49d2d5-ed0e-11f1-8772-026b70720c6d"
+        }
+      ],
+      "summary": "\"El Gato con Sombrero\" presenta a Gabby y Sebastian, quienes intentan adaptarse a una nueva ciudad cuando un misterioso personaje aparece para transformar sus vidas con magia, travesuras y situaciones completamente disparatadas. El icónico personaje creado por Dr. Seuss regresa en una nueva película de animación que llega a la cartelera de LIFE Cinemas como uno de los estrenos infantiles más divertidos para disfrutar en familia. Con la voz original de Bill Hader, esta comedia animada promete humor, fantasía y mucha imaginación. Pero esta vez, el Gato enfrenta su mayor desafío: cumplir una misión del Instituto de la Imaginación y la Inspiración para demostrar que merece conservar su sombrero mágico. Una aventura llena de sorpresas donde la creatividad y la amistad serán protagonistas. Utilizá nuestras promos de cine 2x1 Brou, Antel, Anda y Pronto o 50% de descuento con BBVA.",
+      "metadata": {
+        "duration": 115,
+        "classification": "APTA",
+        "classificationDescription": "",
+        "originalTitle": "THE CAT IN THE HAT",
+        "releaseDate": "2026-10-29",
+        "language": "Español",
+        "directors": [
+          "Alessandro Carloni",
+          "Erica Rivinoja"
+        ],
+        "cast": []
+      }
+    },
+    {
       "id": "life-82a7b1f5-e785-11f1-a4cc-12b3fcdc08e7",
       "title": "HECHIZO: BIENVENIDOS A HEXE",
       "genre": "Animada",
@@ -82,13 +793,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/hechizo-bienvenidos-a-hexe?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-01",
-          "time": "16:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2debe7ba-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
           "date": "2026-12-02",
           "time": "16:00",
           "format": "2D Español",
@@ -96,39 +800,60 @@
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2decc7a6-e786-11f1-a4cc-12b3fcdc08e7"
         },
         {
-          "date": "2026-12-01",
-          "time": "16:00",
+          "date": "2026-12-03",
+          "time": "17:10",
           "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2debe7ba-e786-11f1-a4cc-12b3fcdc08e7"
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2d9bd3-ed0f-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-01",
-          "time": "16:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=a7e04b28-e785-11f1-a4cc-12b3fcdc08e7"
+          "date": "2026-12-04",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2e8dfa-ed0f-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-01",
-          "time": "16:45",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b10e9f6a-e785-11f1-a4cc-12b3fcdc08e7"
+          "date": "2026-12-05",
+          "time": "14:45",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2435008b-edc0-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-01",
-          "time": "19:15",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=959277b3-e785-11f1-a4cc-12b3fcdc08e7"
+          "date": "2026-12-05",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2f448a-ed0f-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-01",
-          "time": "19:15",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9e12a37e-e785-11f1-a4cc-12b3fcdc08e7"
+          "date": "2026-12-06",
+          "time": "14:45",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2b365059-edc0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2fef96-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c307a66-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c318d50-ed0f-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-02",
@@ -164,6 +889,230 @@
           "format": "4D Español",
           "room": "SALA 1 / 4D ",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9e13117d-e785-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2d9bd3-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "18:50",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=618b4a22-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "18:50",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=762f82d7-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2e8dfa-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "18:50",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=618c1167-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "18:50",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=76304418-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "14:45",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2435008b-edc0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "16:10",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=58590d2c-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "16:10",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6d8b391e-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2f448a-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "18:50",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=618caea9-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "18:50",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7630fae3-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "14:45",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2b365059-edc0-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:10",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=5859aea0-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:10",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6d8c21f4-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c2fef96-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:50",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=618ea6f4-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:50",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7631afb6-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "16:10",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=585a4ef5-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "16:10",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6d8d4730-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c307a66-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "18:50",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=618f5fbd-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "18:50",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=76325853-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=585b2085-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:00",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6d8dec75-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:40",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=618ffe55-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:40",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=76333bbf-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:10",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=585bbfab-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:10",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6d8ea611-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "17:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c318d50-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:50",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=61909a3d-ed0e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:50",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7633e112-ed0e-11f1-8772-026b70720c6d"
         }
       ],
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos ocultos y se ve transportada al reino mágico de Hexe, donde es recibida por Ms. Quill y Elias Quire. Mientras se adentra en este mundo fascinante, Billie comienza a descubrir oscuros secretos familiares que podrían cambiar para siempre el destino del mundo mágico de las brujas.",
@@ -192,18 +1141,53 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/puedes-verlo-todo?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-01",
-          "time": "21:15",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b924d5a9-e784-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
           "date": "2026-12-02",
           "time": "21:15",
           "format": "VIP 2D Subtitulada",
           "room": "SALA 3 VIP ",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b9259cc2-e784-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "21:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89f33163-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89f6da33-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89f8adec-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89f9e5cc-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89fb6f28-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89fceccf-ed0f-11f1-8772-026b70720c6d"
         }
       ],
       "summary": "Treinta y cuatro días antes de ingresar a prisión, Elizabeth Holmes, la célebre fundadora de Theranos, invita a un escéptico equipo de filmación a su casa con una sola condición: podrían verlo todo. Lo que empieza como el retrato íntimo de una enigmática criminal se convierte en un alucinante viaje de tres años hacia el abismo, donde la pregunta ya no es qué se muestra, sino qué se esconde detrás de lo que vemos. Un estreno distinto a todo que llega a LIFE Cinemas para que lo vivas en pantalla grande. Nathan Fielder y Lance Oppenheim dirigen esta película que es una de las más comentadas de la temporada. Consultá la cartelera de cine y comprá tus entradas con 2x1 Antel, BROU, Anda y Pronto o 50% de descuento con BBVA.",
@@ -222,308 +1206,115 @@
       }
     },
     {
-      "id": "life-b9535902-dc86-11f1-a4cc-12b3fcdc08e7",
-      "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-      "genre": "Acción",
-      "poster": "posters/life-b9535902-dc86-11f1-a4cc-12b3fcdc08e7.jpg",
-      "trailer": "https://www.youtube.com/watch?v=AfPkrHV3JfY",
+      "id": "life-cfac8958-b206-11f1-9fd4-12b3fcdc08e7",
+      "title": "LA PSICÓPATA",
+      "genre": "Terror ",
+      "poster": "posters/life-cfac8958-b206-11f1-9fd4-12b3fcdc08e7.jpg",
+      "trailer": "https://www.youtube.com/watch?v=m2EA0DgYc-k",
       "source": "life",
-      "url": "https://www.lifecinemas.com.uy/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha?complex=Punta+del+Este",
+      "url": "https://www.lifecinemas.com.uy/pelicula/la-psicopata?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-01",
-          "time": "15:50",
-          "format": "2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e4816021-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "18:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb24e1a-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "15:50",
-          "format": "2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e482390b-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "18:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb2d0a5-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "15:50",
-          "format": "2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e4816021-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "18:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb24e1a-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "21:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3f836c0e-e785-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "21:50",
-          "format": "4D Subtitulada",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=4e82d988-e785-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "15:50",
-          "format": "2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e482390b-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "18:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1cb2d0a5-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "21:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3f8483b1-e785-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "21:50",
-          "format": "4D Subtitulada",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=4e834859-e785-11f1-a4cc-12b3fcdc08e7"
-        }
-      ],
-      "summary": "Es día de cosecha en el Distrito 12 y el nombre que se escucha es el de Haymitch Abernathy. Con apenas 16 años, es arrancado de su familia y de Lenore Dove, la chica que ama, para competir en los 50º Juegos del Hambre, la edición más cruel de todas. Veinticuatro años antes de Katniss, esta es la historia de cómo un chico del Distrito 12 se transformó en el mentor que ya conocemos. Un estreno que llega a LIFE Cinemas para que lo vivas en pantalla grande. Mirá los horarios de cine en la cartelera de cines LIFE y disfrutá las funciones en Montevideo (Tres Cruces y Cultural Alfabeta), Canelones (Costa Urbana Shopping) y Maldonado (Punta Shopping). Tenés entradas 2x1 con Antel, BROU, Anda y Pronto y 50% de descuento con BBVA.",
-      "metadata": {
-        "duration": 159,
-        "classification": "AM 12",
-        "classificationDescription": "",
-        "originalTitle": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
-        "releaseDate": "2026-11-19",
-        "language": "Inglés",
-        "directors": [
-          "Francis Lawrence"
-        ],
-        "cast": [
-          "Joseph Zada",
-          "Elle Fanning",
-          "Mckenna Grace"
-        ]
-      }
-    },
-    {
-      "id": "life-5225c392-ab9e-11f1-9fd4-12b3fcdc08e7",
-      "title": "YO SOY ROCKY",
-      "genre": "Drama",
-      "poster": "posters/life-5225c392-ab9e-11f1-9fd4-12b3fcdc08e7.jpg",
-      "trailer": "https://www.youtube.com/watch?v=KVDVxnGFoSY",
-      "source": "life",
-      "url": "https://www.lifecinemas.com.uy/pelicula/yo-soy-rocky?complex=Punta+del+Este",
-      "sessions": [
-        {
-          "date": "2026-12-01",
-          "time": "21:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12e4c4da-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "21:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12e61075-e786-11f1-a4cc-12b3fcdc08e7"
-        }
-      ],
-      "summary": "Sylvester Stallone era un actor sin dinero y sin gran experiencia. Su forma de hablar y la parálisis parcial de su rostro le cerraban las puertas, así que decidió crear su propia oportunidad y escribió la historia de un boxeador desconocido que se enfrenta al campeón del mundo. Cuando los estudios se interesaron, él rechazó vender el guión y se aferró a ser el protagonista. Este estreno llega a cines LIFE para contarte la verdadera lucha detrás del nacimiento de Rocky, a 50 años de aquel clásico.  Dirigida por Peter Farrelly, el director de Green Book, la película tuvo su estreno mundial en el Festival de Toronto, y lo más elogiado de las primeras reseñas es el trabajo de Anthony Ippolito como el joven Stallone. Mirá los horarios en la cartelera de cine. 2x1 en entradas con Antel, BROU, Anda y Pronto o 50% de descuento con BBVA.",
-      "metadata": {
-        "duration": 127,
-        "classification": "AM 9",
-        "classificationDescription": "",
-        "originalTitle": "I PLAY ROCKY",
-        "releaseDate": "2026-11-19",
-        "language": "Inglés",
-        "directors": [
-          "Peter Farrelly"
-        ],
-        "cast": [
-          "Anthony Ippolito",
-          "AnnaSophia Robb",
-          "Matt Dillon"
-        ]
-      }
-    },
-    {
-      "id": "life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7",
-      "title": "LA NUEVA FOCKER",
-      "genre": "Comedia",
-      "poster": "posters/life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7.jpg",
-      "trailer": "https://www.youtube.com/watch?v=8W5FZbNpt20",
-      "source": "life",
-      "url": "https://www.lifecinemas.com.uy/pelicula/la-nueva-focker?complex=Punta+del+Este",
-      "sessions": [
-        {
-          "date": "2026-12-01",
-          "time": "17:15",
+          "date": "2026-12-03",
+          "time": "22:10",
           "format": "2D Español",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78af18a6-e787-11f1-a4cc-12b3fcdc08e7"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61aafb3-ed0f-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-01",
-          "time": "19:30",
+          "date": "2026-12-04",
+          "time": "22:10",
           "format": "2D Español",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b35ba7-e787-11f1-a4cc-12b3fcdc08e7"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61b9f5f-ed0f-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-02",
-          "time": "17:15",
+          "date": "2026-12-05",
+          "time": "22:10",
           "format": "2D Español",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78afb49b-e787-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:30",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b463b5-e787-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "17:15",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78af18a6-e787-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "19:00",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8e1a0034-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "19:30",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b35ba7-e787-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "21:45",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcb10050-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "17:15",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=78afb49b-e787-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:00",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8e1b0d64-e786-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:30",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06b463b5-e787-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "21:45",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fcb16542-e786-11f1-a4cc-12b3fcdc08e7"
-        }
-      ],
-      "summary": "Pasaron diez años y los papeles se invirtieron: Greg Focker enfrenta su mayor desafío, ser el suegro. Cuando su hijo Henry anuncia su compromiso, Greg intenta ser el patriarca comprensivo que nunca tuvo. Pero la relación de Henry con Olivia, interpretada por Ariana Grande, llega a alterar los equilibrios de la familia, y la presión despierta sus inseguridades. Sin darse cuenta, Greg termina recurriendo a las tácticas de espionaje y paranoia que aprendió del mismísimo Jack Byrnes. Un estreno lleno de caos familiar que llega a LIFE Cinemas con Ben Stiller y Robert De Niro de vuelta en sus papeles más queridos. Mirá los horarios de cine y comprá tus entradass con 2x1 Brou, Antel, Anda y Pronto o 50% OFF con BBVA. ",
-      "metadata": {
-        "duration": 105,
-        "classification": "APTA ",
-        "classificationDescription": "",
-        "originalTitle": "FOCKER-IN-LAW",
-        "releaseDate": "2026-11-24",
-        "language": "Inglés",
-        "directors": [
-          "John Hamburg"
-        ],
-        "cast": [
-          "Ben Stiller",
-          "Robert De Niro",
-          "Ariana Grande"
-        ]
-      }
-    },
-    {
-      "id": "life-8a10333b-5e70-11f0-bea3-12e51ed71713",
-      "title": "EL GATO CON SOMBRERO",
-      "genre": "Animada",
-      "poster": "posters/life-8a10333b-5e70-11f0-bea3-12e51ed71713.jpg",
-      "trailer": "https://www.youtube.com/watch?v=Xl1bNwQNtUo",
-      "source": "life",
-      "url": "https://www.lifecinemas.com.uy/pelicula/el-gato-con-sombrero?complex=Punta+del+Este",
-      "sessions": [
-        {
-          "date": "2026-12-06",
-          "time": "16:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1735084f-eaa9-11f1-a4cc-12b3fcdc08e7"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61c7d88-ed0f-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-06",
-          "time": "16:20",
+          "time": "22:10",
           "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1735084f-eaa9-11f1-a4cc-12b3fcdc08e7"
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61d6fef-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61e3d9b-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61fec97-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61aafb3-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61b9f5f-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61c7d88-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61d6fef-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61e3d9b-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "22:10",
+          "format": "2D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61fec97-ed0f-11f1-8772-026b70720c6d"
         }
       ],
-      "summary": "\"El Gato con Sombrero\" presenta a Gabby y Sebastian, quienes intentan adaptarse a una nueva ciudad cuando un misterioso personaje aparece para transformar sus vidas con magia, travesuras y situaciones completamente disparatadas. El icónico personaje creado por Dr. Seuss regresa en una nueva película de animación que llega a la cartelera de LIFE Cinemas como uno de los estrenos infantiles más divertidos para disfrutar en familia. Con la voz original de Bill Hader, esta comedia animada promete humor, fantasía y mucha imaginación. Pero esta vez, el Gato enfrenta su mayor desafío: cumplir una misión del Instituto de la Imaginación y la Inspiración para demostrar que merece conservar su sombrero mágico. Una aventura llena de sorpresas donde la creatividad y la amistad serán protagonistas. Utilizá nuestras promos de cine 2x1 Brou, Antel, Anda y Pronto o 50% de descuento con BBVA.",
+      "summary": "1858. Winifred Notty, una institutriz aparentemente perfecta, pero con unas formas inquietantes, llega a la mansión Ensor House. Su misión es educar y cuidar de los dos niños de la familia. Pero empieza a obsesionarse con formar parte de la familia. Bajo una fachada dócil y complaciente, se esconden ideas y comportamientos perturbadores y violentos.",
       "metadata": {
-        "duration": 115,
-        "classification": "APTA",
+        "duration": 102,
+        "classification": "AM 15",
         "classificationDescription": "",
-        "originalTitle": "THE CAT IN THE HAT",
-        "releaseDate": "2026-10-29",
-        "language": "Español",
+        "originalTitle": "VICTORIAN PSYCHO",
+        "releaseDate": "2026-12-03",
+        "language": "Inglés",
         "directors": [
-          "Alessandro Carloni",
-          "Erica Rivinoja"
+          "Zachary Wigon"
         ],
-        "cast": []
+        "cast": [
+          "Maika Monroe",
+          "Thomasin McKenzie",
+          "Jason Isaacs"
+        ]
       }
     },
     {
@@ -547,37 +1338,145 @@
       "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
       "sessions": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "15:55",
           "format": "2D Esp",
           "room": "SALA 3"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "18:35",
           "format": "2D Sub",
           "room": "SALA 1"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "22:00",
           "format": "4D Sub",
           "room": "SALA 2"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "time": "15:55",
           "format": "2D Esp",
           "room": "SALA 3"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "time": "18:35",
           "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "15:45",
+          "format": "2D Esp",
           "room": "SALA 1"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-05",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "15:45",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-09",
           "time": "22:00",
           "format": "4D Sub",
           "room": "SALA 2"
@@ -605,16 +1504,52 @@
       "url": "https://www.cinesdeleste.com.uy/movie/4d8b4b38-ad7b-453c-9aff-b1e704792d9c/el-gato-con-sombrero",
       "sessions": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "16:10",
           "format": "2D Esp",
           "room": "SALA 4"
         },
         {
-          "date": "2026-12-02",
-          "time": "16:10",
+          "date": "2026-12-03",
+          "time": "16:20",
           "format": "2D Esp",
-          "room": "SALA 4"
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "16:30",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "16:40",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:40",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "16:30",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:30",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:30",
+          "format": "2D Esp",
+          "room": "SALA 1"
         }
       ]
     },
@@ -639,24 +1574,6 @@
       "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
       "sessions": [
         {
-          "date": "2026-12-01",
-          "time": "16:15",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
           "date": "2026-12-02",
           "time": "16:15",
           "format": "2D Esp",
@@ -673,6 +1590,144 @@
           "time": "21:50",
           "format": "2D Sub",
           "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-03",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "14:20",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "14:20",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
         }
       ]
     },
@@ -697,25 +1752,109 @@
       "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
       "sessions": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "17:10",
           "format": "4D Esp",
           "room": "SALA 2"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "19:35",
           "format": "4D Esp",
           "room": "SALA 2"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "time": "17:10",
           "format": "4D Esp",
           "room": "SALA 2"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "14:45",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "14:45",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-09",
           "time": "19:35",
           "format": "4D Esp",
           "room": "SALA 2"
@@ -743,25 +1882,55 @@
       "url": "https://www.cinesdeleste.com.uy/movie/52052b24-a30a-49e9-8a97-884387d0feea/puedes-verlo-todo",
       "sessions": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "18:40",
           "format": "2D Sub",
           "room": "SALA 4"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "21:30",
           "format": "2D Sub",
           "room": "SALA 3"
         },
         {
-          "date": "2026-12-02",
-          "time": "18:40",
+          "date": "2026-12-03",
+          "time": "21:30",
           "format": "2D Sub",
-          "room": "SALA 4"
+          "room": "SALA 3"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-04",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-09",
           "time": "21:30",
           "format": "2D Sub",
           "room": "SALA 3"
@@ -789,16 +1958,52 @@
       "url": "https://www.cinesdeleste.com.uy/movie/c4ca7e12-7b35-43c2-90fb-135679f7e27f/la-casa",
       "sessions": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "time": "22:10",
           "format": "2D Esp",
           "room": "SALA 4"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "time": "22:10",
           "format": "2D Esp",
-          "room": "SALA 4"
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
         }
       ]
     },
@@ -825,6 +2030,42 @@
         {
           "date": "2026-12-03",
           "time": "18:50",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:00",
           "format": "2D Sub",
           "room": "SALA 1"
         }
