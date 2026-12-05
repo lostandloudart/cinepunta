@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:06:33.872Z",
+  "generatedAt": "2026-12-05T18:00:32.726Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-05T09:06:33.872Z",
+      "updatedAt": "2026-12-05T18:00:32.726Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-05T09:06:33.872Z",
+      "updatedAt": "2026-12-05T18:00:32.726Z",
       "ok": true
     }
   ],
@@ -862,13 +862,6 @@
       "sessions": [
         {
           "date": "2026-12-05",
-          "time": "14:35",
-          "format": "2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0ebc8402-edc0-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-05",
           "time": "16:20",
           "format": "2D Español",
           "room": "SALA 2",
@@ -901,13 +894,6 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab49d2d5-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "14:35",
-          "format": "2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0ebc8402-edc0-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-05",
@@ -959,224 +945,6 @@
         ],
         "cast": []
       }
-    },
-    {
-      "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
-      "title": "La Nueva Focker",
-      "genre": "Comedia",
-      "poster": "posters/este-19ade4db-cacb-4f2d-b3ab-028756a4d468.jpg",
-      "trailer": "https://www.youtube.com/watch?v=uFanjCval3A",
-      "summary": "Diez años después de los últimos eventos, los papeles se invierten y Greg Focker se enfrenta a su mayor reto: ser el suegro. Cuando su hijo Henry anuncia su compromiso, Greg intenta ser el patriarca comprensivo que nunca tuvo, pero la presión hace que afloren en él inseguridades y termina recurriendo a las tácticas de espionaje y paranoia que aprendió del mismísimo Jack Byrnes",
-      "metadata": {
-        "duration": 105,
-        "classification": "APTA",
-        "classificationDescription": "Apta para todo público.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-24",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "14:20",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "16:15",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "14:20",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "16:15",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "16:15",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "16:15",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "16:15",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        }
-      ]
-    },
-    {
-      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "genre": "Animación",
-      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
-      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "metadata": {
-        "duration": 110,
-        "classification": "Apta + 6",
-        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-26",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "14:45",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "14:45",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        }
-      ]
     },
     {
       "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
@@ -1291,6 +1059,124 @@
       ]
     },
     {
+      "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
+      "title": "La Nueva Focker",
+      "genre": "Comedia",
+      "poster": "posters/este-19ade4db-cacb-4f2d-b3ab-028756a4d468.jpg",
+      "trailer": "https://www.youtube.com/watch?v=uFanjCval3A",
+      "summary": "Diez años después de los últimos eventos, los papeles se invierten y Greg Focker se enfrenta a su mayor reto: ser el suegro. Cuando su hijo Henry anuncia su compromiso, Greg intenta ser el patriarca comprensivo que nunca tuvo, pero la presión hace que afloren en él inseguridades y termina recurriendo a las tácticas de espionaje y paranoia que aprendió del mismísimo Jack Byrnes",
+      "metadata": {
+        "duration": 105,
+        "classification": "APTA",
+        "classificationDescription": "Apta para todo público.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-24",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "14:20",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "16:15",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:10",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
       "id": "este-4d8b4b38-ad7b-453c-9aff-b1e704792d9c",
       "title": "El Gato Con Sombrero",
       "genre": "Animación",
@@ -1339,6 +1225,94 @@
           "time": "16:30",
           "format": "2D Esp",
           "room": "SALA 1"
+        }
+      ]
+    },
+    {
+      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "genre": "Animación",
+      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
+      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "metadata": {
+        "duration": 110,
+        "classification": "Apta + 6",
+        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-26",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "14:45",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "17:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:35",
+          "format": "4D Esp",
+          "room": "SALA 2"
         }
       ]
     },
