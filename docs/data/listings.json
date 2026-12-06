@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:07:03.878Z",
+  "generatedAt": "2026-12-06T07:36:24.984Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-06T00:07:03.878Z",
+      "updatedAt": "2026-12-06T07:36:24.984Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-06T00:07:03.878Z",
+      "updatedAt": "2026-12-06T07:36:24.984Z",
       "ok": true
     }
   ],
@@ -115,62 +115,34 @@
       }
     },
     {
-      "id": "life-54777b16-cbc4-11f0-98bc-12ef3739f737",
+      "id": "life-b9535902-dc86-11f1-a4cc-12b3fcdc08e7",
       "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
       "genre": "Acción",
-      "poster": "posters/life-54777b16-cbc4-11f0-98bc-12ef3739f737.jpg",
+      "poster": "posters/life-b9535902-dc86-11f1-a4cc-12b3fcdc08e7.jpg",
       "trailer": "https://www.youtube.com/watch?v=AfPkrHV3JfY",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-05",
-          "time": "21:20",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c99111f-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-06",
-          "time": "21:20",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c99ad26-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "21:20",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c9a4089-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "21:20",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c9b6232-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "21:20",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8c99111f-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "21:20",
-          "format": "4D Subtitulada",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9a801453-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-05",
           "time": "21:50",
           "format": "2D Español",
           "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203c73ec-ed0f-11f1-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203d1701-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203dc04a-ed0f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=203f15b6-ed0f-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-06",
@@ -348,13 +320,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/la-psicopata?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-05",
-          "time": "22:10",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61c7d88-ed0f-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-06",
           "time": "22:10",
           "format": "2D Español",
@@ -374,13 +339,6 @@
           "format": "2D Español",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61fec97-ed0f-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "22:10",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d61c7d88-ed0f-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-06",
@@ -423,49 +381,14 @@
       }
     },
     {
-      "id": "life-ae8025b4-e387-11f1-a4cc-12b3fcdc08e7",
+      "id": "life-e12c4852-e37a-11f1-a4cc-12b3fcdc08e7",
       "title": "PUEDES VERLO TODO",
       "genre": "Documental",
-      "poster": "posters/life-ae8025b4-e387-11f1-a4cc-12b3fcdc08e7.jpg",
+      "poster": "posters/life-e12c4852-e37a-11f1-a4cc-12b3fcdc08e7.jpg",
       "trailer": null,
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/puedes-verlo-todo?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "21:30",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89f8adec-ed0f-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "21:30",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89f9e5cc-ed0f-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "21:30",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89fb6f28-ed0f-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "21:30",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89fceccf-ed0f-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "21:30",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=89f8adec-ed0f-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2026-12-06",
           "time": "21:30",
@@ -504,10 +427,10 @@
       }
     },
     {
-      "id": "life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7",
+      "id": "life-41d2b0ba-66b4-11f1-b5cd-12b3fcdc08e7",
       "title": "LA NUEVA FOCKER",
       "genre": "Comedia",
-      "poster": "posters/life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7.jpg",
+      "poster": "posters/life-41d2b0ba-66b4-11f1-b5cd-12b3fcdc08e7.jpg",
       "trailer": "https://www.youtube.com/watch?v=8W5FZbNpt20",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/la-nueva-focker?complex=Punta+del+Este",
@@ -863,58 +786,6 @@
       }
     },
     {
-      "id": "este-52052b24-a30a-49e9-8a97-884387d0feea",
-      "title": "Puedes Verlo Todo",
-      "genre": "Documental",
-      "poster": "posters/este-52052b24-a30a-49e9-8a97-884387d0feea.jpg",
-      "trailer": "https://www.youtube.com/watch?v=Nr1pg0RjVLI",
-      "summary": "Treinta y cuatro días antes de que la envíen a prisión, la notoria fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de un delincuente enigmático se convierte en un alucinante viaje de tres años hacia el abismo.",
-      "metadata": {
-        "duration": 175,
-        "classification": "Apta + 15",
-        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-26",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/52052b24-a30a-49e9-8a97-884387d0feea/puedes-verlo-todo",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        }
-      ]
-    },
-    {
       "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
       "title": "La Nueva Focker",
       "genre": "Comedia",
@@ -934,12 +805,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
       "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
         {
           "date": "2026-12-06",
           "time": "14:20",
@@ -1021,158 +886,6 @@
       ]
     },
     {
-      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
-      "title": "Los Juegos del Hambre Amanece Cosecha",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
-      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
-      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "metadata": {
-        "duration": 160,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-18",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "15:45",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        }
-      ]
-    },
-    {
-      "id": "este-c4ca7e12-7b35-43c2-90fb-135679f7e27f",
-      "title": "La Casa",
-      "genre": "Comedia Dramática",
-      "poster": "posters/este-c4ca7e12-7b35-43c2-90fb-135679f7e27f.jpg",
-      "trailer": "https://www.youtube.com/watch?v=20B0K5FX4kE",
-      "summary": "Después de muchos años trabajando para una empresa multinacional, Hugo Vaca es despedido y debe enfrentar la dura realidad del mercado laboral. Al borde de la desesperación, conecta a través de un amigo con un grupo de inversionistas que ofrecen comprar su casa, valorada en un millón de dólares, por 50 por ciento de su valor pero con derecho a usarla hasta que muera. Acorralado por la realidad, acepta el trato, pero las cosas terminan por complicarse mucho más de lo que esperaba.",
-      "metadata": {
-        "duration": 110,
-        "classification": "Apta + 15",
-        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-10-15",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/c4ca7e12-7b35-43c2-90fb-135679f7e27f/la-casa",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        }
-      ]
-    },
-    {
       "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
       "title": "Hechizo: Bienvenidos a Hexe",
       "genre": "Animación",
@@ -1244,6 +957,100 @@
           "date": "2026-12-09",
           "time": "19:35",
           "format": "4D Esp",
+          "room": "SALA 2"
+        }
+      ]
+    },
+    {
+      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
+      "title": "Los Juegos del Hambre Amanece Cosecha",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
+      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "metadata": {
+        "duration": 160,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-18",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
+      "sessions": [
+        {
+          "date": "2026-12-06",
+          "time": "15:45",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "22:00",
+          "format": "4D Sub",
           "room": "SALA 2"
         }
       ]
@@ -1336,6 +1143,98 @@
           "date": "2026-12-09",
           "time": "19:00",
           "format": "2D Sub",
+          "room": "SALA 1"
+        }
+      ]
+    },
+    {
+      "id": "este-52052b24-a30a-49e9-8a97-884387d0feea",
+      "title": "Puedes Verlo Todo",
+      "genre": "Documental",
+      "poster": "posters/este-52052b24-a30a-49e9-8a97-884387d0feea.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Nr1pg0RjVLI",
+      "summary": "Treinta y cuatro días antes de que la envíen a prisión, la notoria fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de un delincuente enigmático se convierte en un alucinante viaje de tres años hacia el abismo.",
+      "metadata": {
+        "duration": 175,
+        "classification": "Apta + 15",
+        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-26",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/52052b24-a30a-49e9-8a97-884387d0feea/puedes-verlo-todo",
+      "sessions": [
+        {
+          "date": "2026-12-06",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:30",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        }
+      ]
+    },
+    {
+      "id": "este-c4ca7e12-7b35-43c2-90fb-135679f7e27f",
+      "title": "La Casa",
+      "genre": "Comedia Dramática",
+      "poster": "posters/este-c4ca7e12-7b35-43c2-90fb-135679f7e27f.jpg",
+      "trailer": "https://www.youtube.com/watch?v=20B0K5FX4kE",
+      "summary": "Después de muchos años trabajando para una empresa multinacional, Hugo Vaca es despedido y debe enfrentar la dura realidad del mercado laboral. Al borde de la desesperación, conecta a través de un amigo con un grupo de inversionistas que ofrecen comprar su casa, valorada en un millón de dólares, por 50 por ciento de su valor pero con derecho a usarla hasta que muera. Acorralado por la realidad, acepta el trato, pero las cosas terminan por complicarse mucho más de lo que esperaba.",
+      "metadata": {
+        "duration": 110,
+        "classification": "Apta + 15",
+        "classificationDescription": "Apta para mayores de 15 años. Presentar cedula de identidad. Menores de 15 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-10-15",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/c4ca7e12-7b35-43c2-90fb-135679f7e27f/la-casa",
+      "sessions": [
+        {
+          "date": "2026-12-06",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "22:10",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "22:10",
+          "format": "2D Esp",
           "room": "SALA 1"
         }
       ]
