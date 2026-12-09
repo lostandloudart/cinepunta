@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:48:40.183Z",
+  "generatedAt": "2026-12-09T21:01:58.255Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-09T05:48:40.183Z",
+      "updatedAt": "2026-12-09T21:01:58.255Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-09T05:48:40.183Z",
+      "updatedAt": "2026-12-09T21:01:58.255Z",
       "ok": true
     }
   ],
@@ -932,21 +932,14 @@
       }
     },
     {
-      "id": "life-41d2b0ba-66b4-11f1-b5cd-12b3fcdc08e7",
+      "id": "life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7",
       "title": "LA NUEVA FOCKER",
       "genre": "Comedia",
-      "poster": "posters/life-41d2b0ba-66b4-11f1-b5cd-12b3fcdc08e7.jpg",
+      "poster": "posters/life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7.jpg",
       "trailer": "https://www.youtube.com/watch?v=8W5FZbNpt20",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/la-nueva-focker?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-09",
-          "time": "17:00",
-          "format": "VIP 2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6f5c7891-ed0f-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2026-12-09",
           "time": "19:15",
@@ -1082,13 +1075,6 @@
       "sessions": [
         {
           "date": "2026-12-09",
-          "time": "16:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=585bbfab-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-09",
           "time": "18:50",
           "format": "3D Español",
           "room": "SALA 1",
@@ -1177,27 +1163,6 @@
           "format": "3D Español",
           "room": "SALA 1",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fef85487-f26b-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "16:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=585bbfab-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "16:10",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6d8ea611-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "17:10",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=9c318d50-ed0f-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-09",
@@ -1464,13 +1429,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/el-gato-con-sombrero?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-09",
-          "time": "16:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab49d2d5-ed0e-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-10",
           "time": "16:20",
           "format": "2D Español",
@@ -1525,13 +1483,6 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=afc15aa8-f279-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "16:20",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ab49d2d5-ed0e-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-10",
@@ -1625,12 +1576,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
       "sessions": [
-        {
-          "date": "2026-12-09",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
         {
           "date": "2026-12-09",
           "time": "18:35",
@@ -1760,6 +1705,64 @@
       ]
     },
     {
+      "id": "este-4052f496-e54e-408b-b53e-9c42b2cf80d3",
+      "title": "Spider-Man: Un Nuevo Nuevo Día",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-4052f496-e54e-408b-b53e-9c42b2cf80d3.jpg",
+      "trailer": "https://www.youtube.com/watch?v=fazzoFecoGs",
+      "summary": "Han pasado cuatro años desde los acontecimientos de Sin Camino a Casa, y Peter ahora es un adulto que vive completamente solo, habiéndose borrado voluntariamente de la vida y los recuerdos de sus seres queridos. Combatiendo el crimen en una Nueva York que ya no lo conoce, se ha dedicado por completo a proteger su ciudad —un Spider-Man a tiempo completo—, pero a medida que las exigencias se intensifican, la presión desencadena una sorprendente evolución física que amenaza su existencia, al tiempo que un nuevo y extraño patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado jamás.<strong>“versión extendida que incluye nuevas escenas, bloopers y un par de sorpresas más”</strong>",
+      "metadata": {
+        "duration": 155,
+        "classification": "Apta + 9",
+        "classificationDescription": "Apta para mayores de 9 años. Presentar cedula de identidad. Menores de 9 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-12-03",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/4052f496-e54e-408b-b53e-9c42b2cf80d3/spider-man-un-nuevo-nuevo-dia",
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        }
+      ]
+    },
+    {
       "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
       "title": "La Nueva Focker",
       "genre": "Comedia",
@@ -1779,12 +1782,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
       "sessions": [
-        {
-          "date": "2026-12-09",
-          "time": "16:15",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
         {
           "date": "2026-12-09",
           "time": "19:10",
@@ -1926,34 +1923,6 @@
       ]
     },
     {
-      "id": "este-4d8b4b38-ad7b-453c-9aff-b1e704792d9c",
-      "title": "El Gato Con Sombrero",
-      "genre": "Animación",
-      "poster": "posters/este-4d8b4b38-ad7b-453c-9aff-b1e704792d9c.jpg",
-      "trailer": "https://www.youtube.com/watch?v=uyP8q3BQ0C4",
-      "summary": "El Gato enfrenta su tarea más difícil hasta ahora para el I.I.I.I. (Instituto para la Institución de Imaginación e Inspiración, LLC): animar a Gabby y Sebastian, una pareja de hermanos que están luchando con su mudanza a un nuevo pueblo. Conocido por llevar las cosas demasiado lejos, esta podría ser la última oportunidad de este agente del caos para demostrar su valía... ¡o perder su sombrero mágico!",
-      "metadata": {
-        "duration": 115,
-        "classification": "APTA",
-        "classificationDescription": "Apta para todo público.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-10-31",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/4d8b4b38-ad7b-453c-9aff-b1e704792d9c/el-gato-con-sombrero",
-      "sessions": [
-        {
-          "date": "2026-12-09",
-          "time": "16:30",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        }
-      ]
-    },
-    {
       "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
       "title": "Hechizo: Bienvenidos a Hexe",
       "genre": "Animación",
@@ -1973,12 +1942,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
       "sessions": [
-        {
-          "date": "2026-12-09",
-          "time": "17:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
         {
           "date": "2026-12-09",
           "time": "19:35",
@@ -2116,64 +2079,6 @@
           "time": "19:15",
           "format": "3D Esp",
           "room": "SALA 3"
-        }
-      ]
-    },
-    {
-      "id": "este-4052f496-e54e-408b-b53e-9c42b2cf80d3",
-      "title": "Spider-Man: Un Nuevo Nuevo Día",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-4052f496-e54e-408b-b53e-9c42b2cf80d3.jpg",
-      "trailer": "https://www.youtube.com/watch?v=fazzoFecoGs",
-      "summary": "Han pasado cuatro años desde los acontecimientos de Sin Camino a Casa, y Peter ahora es un adulto que vive completamente solo, habiéndose borrado voluntariamente de la vida y los recuerdos de sus seres queridos. Combatiendo el crimen en una Nueva York que ya no lo conoce, se ha dedicado por completo a proteger su ciudad —un Spider-Man a tiempo completo—, pero a medida que las exigencias se intensifican, la presión desencadena una sorprendente evolución física que amenaza su existencia, al tiempo que un nuevo y extraño patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado jamás.<strong>“versión extendida que incluye nuevas escenas, bloopers y un par de sorpresas más”</strong>",
-      "metadata": {
-        "duration": 155,
-        "classification": "Apta + 9",
-        "classificationDescription": "Apta para mayores de 9 años. Presentar cedula de identidad. Menores de 9 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-12-03",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/4052f496-e54e-408b-b53e-9c42b2cf80d3/spider-man-un-nuevo-nuevo-dia",
-      "sessions": [
-        {
-          "date": "2026-12-09",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-10",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
         }
       ]
     },
