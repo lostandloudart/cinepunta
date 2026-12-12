@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:54:53.227Z",
+  "generatedAt": "2026-12-12T11:08:24.652Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-11T20:54:53.227Z",
+      "updatedAt": "2026-12-12T11:08:24.652Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-11T20:54:53.227Z",
+      "updatedAt": "2026-12-12T11:08:24.652Z",
       "ok": true
     }
   ],
@@ -87,6 +87,13 @@
           "format": "2D Subtitulada",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe4ab7b-bb34-11f1-9fd4-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5308d-bb34-11f1-9fd4-12b3fcdc08e7"
         },
         {
           "date": "2026-12-16",
@@ -290,9 +297,44 @@
           "format": "2D Subtitulada",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe4ab7b-bb34-11f1-9fd4-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06c86915-be91-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1a010076-be91-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:00",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2c97e57b-be91-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc7b0ea-be90-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5308d-bb34-11f1-9fd4-12b3fcdc08e7"
         }
       ],
-      "summary": "\"Avengers: Doomsday\" llega en diciembre como el estreno más esperado del año y el evento cinematográfico más grande del Universo Marvel. Los Vengadores enfrentan a Dr. Victor Von Doom, un genio con el poder y la ambición de destruir el multiverso entero. Pero la verdadera sorpresa es quien está del otro lado: Robert Downey Jr. regresa al MCU en un papel que nadie esperaba, dando vida al enemigo más brillante y peligroso que los héroes hayan enfrentado jamás. El destino de todos los mundos se convierte en el nuevo centro de una batalla sin precedentes. Revisá la cartelera de cine y elegí una de las funciones de cine disponibles en las salas Infinity Vision de Life Tres Cruces y Life Punta Shopping.",
+      "summary": "\"Avengers: Doomsday\" llega en diciembre como el estreno más esperado del año y el evento cinematográfico más grande del Universo Marvel. Los Vengadores enfrentan a Dr. Victor Von Doom, un genio con el poder y la ambición de destruir el multiverso entero. Pero la verdadera sorpresa es quien está del otro lado: Robert Downey Jr. regresa al MCU en un papel que nadie esperaba, dando vida al enemigo más brillante y peligroso que los héroes hayan enfrentado jamás. El destino de todos los mundos se convierte en el nuevo centro de una batalla sin precedentes. Revisá la cartelera de cine y elegí una de las funciones de cine disponibles en las salas Infinity Vision de Life Tres Cruces y Life Punta Shopping. (*) No aplican promos ni pases.",
       "metadata": {
         "duration": 150,
         "classification": "EN ESPERA DE CALIFICACIÓN",
@@ -396,6 +438,13 @@
           "format": "VIP 2D Subtitulada",
           "room": "SALA 3 VIP ",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=72430b31-f2fd-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:45",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7243885f-f2fd-11f1-8772-026b70720c6d"
         }
       ],
       "summary": "El destino de Arrakis vuelve a decidirse en pantalla grande. D\"una: Parte Tres\" es el capítulo final de la trilogía de Denis Villeneuve. Su estreno es en diciembre, pero los fans ya pueden comprar su entrada de cine. Casi dos décadas después de alcanzar el poder, Paul Atreides gobierna como Emperador mientras las consecuencias de sus decisiones comienzan a perseguirlo. Entre visiones de traición, antiguos aliados y nuevas amenazas, Chani ocupa el nuevo centro de una conspiración capaz de poner en peligro su imperio y todo aquello que todavía ama. Denis Villeneuve regresa para llevar su monumental saga de ciencia ficción hacia su desenlace más oscuro y ambicioso. Disfrutala desde el 17 de diciembre con funciones en Life Cultural Alfabera, Life Tres Cruces, Life Costa Urbana y Life Punta Shopping y aprovechá entradas 2x1 con Brou, Antel, Anda y Pronto o 50% de descuento con BBVA.",
@@ -426,13 +475,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/spiderman-un-nuevo-nuevo-dia?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "time": "18:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=daf0568e-f26d-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-12",
           "time": "18:45",
           "format": "2D Español",
@@ -452,13 +494,6 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=daf21a96-f26d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "18:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=daf0568e-f26d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-12",
@@ -510,13 +545,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "time": "21:50",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f638ca8c-f26d-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-12",
           "time": "21:50",
           "format": "2D Español",
@@ -543,27 +571,6 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f63b46f9-f26d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "21:20",
-          "format": "4D Subtitulada",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8a202d5b-f26d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "21:20",
-          "format": "2D Subtitulada",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=d8a07f8d-f26c-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "21:50",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f638ca8c-f26d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-12",
@@ -664,13 +671,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/yo-soy-rocky?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "time": "19:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1a8fbab7-f270-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-12",
           "time": "19:30",
           "format": "2D Subtitulada",
@@ -690,13 +690,6 @@
           "format": "2D Subtitulada",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3580f499-f270-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "19:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1a8fbab7-f270-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-12",
@@ -748,13 +741,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/la-psicopata?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "time": "22:10",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6c4b206e-f271-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-12",
           "time": "22:10",
           "format": "2D Español",
@@ -774,13 +760,6 @@
           "format": "2D Español",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=8434fccb-f271-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "22:10",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6c4b206e-f271-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-12",
@@ -832,13 +811,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/puedes-verlo-todo?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "time": "21:30",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=5afacb6e-f270-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-12",
           "time": "21:30",
           "format": "VIP 2D Subtitulada",
@@ -876,20 +848,41 @@
       }
     },
     {
-      "id": "life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7",
+      "id": "life-59515b7c-ed0f-11f1-8772-026b70720c6d",
       "title": "LA NUEVA FOCKER",
       "genre": "Comedia",
-      "poster": "posters/life-a7e06250-e299-11f1-a4cc-12b3fcdc08e7.jpg",
+      "poster": "posters/life-59515b7c-ed0f-11f1-8772-026b70720c6d.jpg",
       "trailer": "https://www.youtube.com/watch?v=8W5FZbNpt20",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/la-nueva-focker?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "time": "19:15",
-          "format": "VIP 2D Subtitulada",
+          "date": "2026-12-12",
+          "time": "17:00",
+          "format": "VIP 2D Español",
           "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3c9a3883-f26f-11f1-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f5ab856e-f26e-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=03cc3df9-f26f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0e70dfc6-f26f-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "17:00",
+          "format": "VIP 2D Español",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=17a402e4-f26f-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-12",
@@ -1016,20 +1009,6 @@
           "format": "2D Español",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fc2b791e-f26f-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "18:50",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=6b16f31e-f26c-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "18:50",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e3eb9a5f-f26b-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-12",
@@ -1312,164 +1291,6 @@
       }
     },
     {
-      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
-      "title": "Los Juegos del Hambre Amanece Cosecha",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
-      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
-      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "metadata": {
-        "duration": 160,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-18",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "15:45",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:45",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-15",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-15",
-          "time": "18:25",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-15",
-          "time": "20:50",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "22:00",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        }
-      ]
-    },
-    {
-      "id": "este-4052f496-e54e-408b-b53e-9c42b2cf80d3",
-      "title": "Spider-Man: Un Nuevo Nuevo Día",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-4052f496-e54e-408b-b53e-9c42b2cf80d3.jpg",
-      "trailer": "https://www.youtube.com/watch?v=fazzoFecoGs",
-      "summary": "Han pasado cuatro años desde los acontecimientos de Sin Camino a Casa, y Peter ahora es un adulto que vive completamente solo, habiéndose borrado voluntariamente de la vida y los recuerdos de sus seres queridos. Combatiendo el crimen en una Nueva York que ya no lo conoce, se ha dedicado por completo a proteger su ciudad —un Spider-Man a tiempo completo—, pero a medida que las exigencias se intensifican, la presión desencadena una sorprendente evolución física que amenaza su existencia, al tiempo que un nuevo y extraño patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado jamás.<strong>“versión extendida que incluye nuevas escenas, bloopers y un par de sorpresas más”</strong>",
-      "metadata": {
-        "duration": 155,
-        "classification": "Apta + 9",
-        "classificationDescription": "Apta para mayores de 9 años. Presentar cedula de identidad. Menores de 9 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-12-03",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/4052f496-e54e-408b-b53e-9c42b2cf80d3/spider-man-un-nuevo-nuevo-dia",
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "19:00",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        }
-      ]
-    },
-    {
       "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
       "title": "La Nueva Focker",
       "genre": "Comedia",
@@ -1489,18 +1310,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
       "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "19:10",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
         {
           "date": "2026-12-12",
           "time": "14:25",
@@ -1614,12 +1423,6 @@
       "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "time": "19:35",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
           "date": "2026-12-12",
           "time": "14:45",
           "format": "4D Esp",
@@ -1718,6 +1521,146 @@
       ]
     },
     {
+      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
+      "title": "Los Juegos del Hambre Amanece Cosecha",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
+      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "metadata": {
+        "duration": 160,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-18",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "15:45",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "15:45",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:25",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "20:50",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "22:00",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
+      "id": "este-4052f496-e54e-408b-b53e-9c42b2cf80d3",
+      "title": "Spider-Man: Un Nuevo Nuevo Día",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-4052f496-e54e-408b-b53e-9c42b2cf80d3.jpg",
+      "trailer": "https://www.youtube.com/watch?v=fazzoFecoGs",
+      "summary": "Han pasado cuatro años desde los acontecimientos de Sin Camino a Casa, y Peter ahora es un adulto que vive completamente solo, habiéndose borrado voluntariamente de la vida y los recuerdos de sus seres queridos. Combatiendo el crimen en una Nueva York que ya no lo conoce, se ha dedicado por completo a proteger su ciudad —un Spider-Man a tiempo completo—, pero a medida que las exigencias se intensifican, la presión desencadena una sorprendente evolución física que amenaza su existencia, al tiempo que un nuevo y extraño patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado jamás.<strong>“versión extendida que incluye nuevas escenas, bloopers y un par de sorpresas más”</strong>",
+      "metadata": {
+        "duration": 155,
+        "classification": "Apta + 9",
+        "classificationDescription": "Apta para mayores de 9 años. Presentar cedula de identidad. Menores de 9 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-12-03",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/4052f496-e54e-408b-b53e-9c42b2cf80d3/spider-man-un-nuevo-nuevo-dia",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "19:00",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        }
+      ]
+    },
+    {
       "id": "este-52052b24-a30a-49e9-8a97-884387d0feea",
       "title": "Puedes Verlo Todo",
       "genre": "Documental",
@@ -1737,12 +1680,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/52052b24-a30a-49e9-8a97-884387d0feea/puedes-verlo-todo",
       "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "21:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
         {
           "date": "2026-12-12",
           "time": "21:30",
@@ -1789,12 +1726,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/c4ca7e12-7b35-43c2-90fb-135679f7e27f/la-casa",
       "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "22:10",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
         {
           "date": "2026-12-12",
           "time": "22:10",
@@ -1873,6 +1804,12 @@
         },
         {
           "date": "2026-12-19",
+          "time": "21:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-20",
           "time": "21:40",
           "format": "2D Sub",
           "room": "SALA 3"
@@ -2021,6 +1958,42 @@
         },
         {
           "date": "2026-12-19",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "14:50",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:10",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:30",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-20",
           "time": "21:50",
           "format": "2D Sub",
           "room": "SALA 1"
