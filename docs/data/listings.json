@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:56:32.578Z",
+  "generatedAt": "2026-12-13T17:45:58.604Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-13T02:56:32.578Z",
+      "updatedAt": "2026-12-13T17:45:58.604Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-13T02:56:32.578Z",
+      "updatedAt": "2026-12-13T17:45:58.604Z",
       "ok": true
     }
   ],
@@ -94,6 +94,13 @@
           "format": "2D Subtitulada",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5308d-bb34-11f1-9fd4-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5b576-bb34-11f1-9fd4-12b3fcdc08e7"
         },
         {
           "date": "2026-12-16",
@@ -339,6 +346,41 @@
           "format": "2D Subtitulada",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5308d-bb34-11f1-9fd4-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06c8f3f6-be91-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1a01a101-be91-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2c987d10-be91-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc82852-be90-11f1-a4cc-12b3fcdc08e7"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5b576-bb34-11f1-9fd4-12b3fcdc08e7"
         }
       ],
       "summary": "\"Avengers: Doomsday\" llega en diciembre como el estreno más esperado del año y el evento cinematográfico más grande del Universo Marvel. Los Vengadores enfrentan a Dr. Victor Von Doom, un genio con el poder y la ambición de destruir el multiverso entero. Pero la verdadera sorpresa es quien está del otro lado: Robert Downey Jr. regresa al MCU en un papel que nadie esperaba, dando vida al enemigo más brillante y peligroso que los héroes hayan enfrentado jamás. El destino de todos los mundos se convierte en el nuevo centro de una batalla sin precedentes. Revisá la cartelera de cine y elegí una de las funciones de cine disponibles en las salas Infinity Vision de Life Tres Cruces y Life Punta Shopping. (*) No aplican promos ni pases.",
@@ -452,6 +494,13 @@
           "format": "VIP 2D Subtitulada",
           "room": "SALA 3 VIP ",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7243885f-f2fd-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:45",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7243ff71-f2fd-11f1-8772-026b70720c6d"
         }
       ],
       "summary": "El destino de Arrakis vuelve a decidirse en pantalla grande. D\"una: Parte Tres\" es el capítulo final de la trilogía de Denis Villeneuve. Su estreno es en diciembre, pero los fans ya pueden comprar su entrada de cine. Casi dos décadas después de alcanzar el poder, Paul Atreides gobierna como Emperador mientras las consecuencias de sus decisiones comienzan a perseguirlo. Entre visiones de traición, antiguos aliados y nuevas amenazas, Chani ocupa el nuevo centro de una conspiración capaz de poner en peligro su imperio y todo aquello que todavía ama. Denis Villeneuve regresa para llevar su monumental saga de ciencia ficción hacia su desenlace más oscuro y ambicioso. Disfrutala desde el 17 de diciembre con funciones en Life Cultural Alfabera, Life Tres Cruces, Life Costa Urbana y Life Punta Shopping y aprovechá entradas 2x1 con Brou, Antel, Anda y Pronto o 50% de descuento con BBVA.",
@@ -1116,6 +1165,88 @@
       }
     },
     {
+      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
+      "title": "Los Juegos del Hambre Amanece Cosecha",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
+      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "metadata": {
+        "duration": 160,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-18",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "time": "15:45",
+          "format": "2D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "18:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "22:00",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "15:55",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:25",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "20:50",
+          "format": "4D Sub",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "22:00",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
       "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
       "title": "La Nueva Focker",
       "genre": "Comedia",
@@ -1135,12 +1266,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
       "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "14:25",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
         {
           "date": "2026-12-13",
           "time": "16:15",
@@ -1225,12 +1350,6 @@
       "sessions": [
         {
           "date": "2026-12-13",
-          "time": "14:45",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-13",
           "time": "16:45",
           "format": "2D Esp",
           "room": "SALA 3"
@@ -1294,88 +1413,6 @@
           "time": "19:15",
           "format": "3D Esp",
           "room": "SALA 3"
-        }
-      ]
-    },
-    {
-      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
-      "title": "Los Juegos del Hambre Amanece Cosecha",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
-      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
-      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "metadata": {
-        "duration": 160,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-18",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "15:45",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "18:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "22:00",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-15",
-          "time": "15:55",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-15",
-          "time": "18:25",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-15",
-          "time": "20:50",
-          "format": "4D Sub",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "22:00",
-          "format": "2D Sub",
-          "room": "SALA 4"
         }
       ]
     },
