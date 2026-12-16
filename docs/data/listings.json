@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:27:48.677Z",
+  "generatedAt": "2026-12-16T21:45:13.726Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-16T12:27:48.677Z",
+      "updatedAt": "2026-12-16T21:45:13.726Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-16T12:27:48.677Z",
+      "updatedAt": "2026-12-16T21:45:13.726Z",
       "ok": true
     }
   ],
@@ -39,13 +39,6 @@
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/avengers-doomsday?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "17:30",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ed32518a-f267-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2026-12-16",
           "time": "21:00",
@@ -171,34 +164,6 @@
           "format": "3D Español",
           "room": "SALA 1",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc9380c-be90-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "16:15",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=971dacc8-f56a-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "17:30",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=04363cb3-f268-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "17:30",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ed32518a-f267-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "18:00",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=08aeef9c-baeb-11f1-9fd4-12b3fcdc08e7"
         },
         {
           "date": "2026-12-16",
@@ -1042,7 +1007,7 @@
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=4c31ff1e-f7f5-11f1-8772-026b70720c6d"
         }
       ],
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos ocultos y se ve transportada al reino mágico de Hexe, donde es recibida por Ms. Quill y Elias Quire. Mientras se adentra en este mundo fascinante, Billie comienza a descubrir oscuros secretos familiares que podrían cambiar para siempre el destino del mundo mágico de las brujas.",
+      "summary": "Billie es una adolescente impulsiva y poco convencional que nunca logró encajar. Un día desata sin querer unos poderes mágicos que ni sabía que tenía y sale disparada de su vida cotidiana hacia Hexe, un reino mágico donde la reciben Ms. Quill, una pluma de escribir encantada, y Elias Quire, un diario mágico que la acompañará en su aventura. Mientras descubre este mundo fascinante, Billie empieza a encontrar oscuros secretos familiares que podrían cambiar para siempre el destino de las brujas. Un estreno para toda la familia que llegó a LIFE Cinemas. Este largometraje de Disney aborda la identidad, la autenticidad y las relaciones familiares a través de una aventura mágica. Mirá la cartelera de cine y viví las funciones con entradas 2x1 Brou, Antel, Anda y Pronto o 50% de descuento con BBVA.",
       "metadata": {
         "duration": 109,
         "classification": "AM 6",
@@ -1057,6 +1022,124 @@
         ],
         "cast": []
       }
+    },
+    {
+      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
+      "title": "Duna: Parte Tres",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
+      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
+      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
+      "metadata": {
+        "duration": 150,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-12-15",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "18:55",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "21:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "19:25",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "21:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "19:25",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "21:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "19:25",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:25",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "19:35",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:10",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:35",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:10",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:35",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:10",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        }
+      ]
     },
     {
       "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
@@ -1078,36 +1161,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
       "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "15:30",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "15:50",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "18:10",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "18:30",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "18:35",
-          "format": "2D Esp",
-          "room": "SALA 3"
-        },
         {
           "date": "2026-12-16",
           "time": "21:30",
@@ -1545,12 +1598,6 @@
       "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
       "sessions": [
         {
-          "date": "2026-12-16",
-          "time": "15:45",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
           "date": "2026-12-17",
           "time": "14:35",
           "format": "2D Esp",
@@ -1633,152 +1680,6 @@
           "time": "17:10",
           "format": "2D Esp",
           "room": "SALA 4"
-        }
-      ]
-    },
-    {
-      "id": "este-19ade4db-cacb-4f2d-b3ab-028756a4d468",
-      "title": "La Nueva Focker",
-      "genre": "Comedia",
-      "poster": "posters/este-19ade4db-cacb-4f2d-b3ab-028756a4d468.jpg",
-      "trailer": "https://www.youtube.com/watch?v=uFanjCval3A",
-      "summary": "Diez años después de los últimos eventos, los papeles se invierten y Greg Focker se enfrenta a su mayor reto: ser el suegro. Cuando su hijo Henry anuncia su compromiso, Greg intenta ser el patriarca comprensivo que nunca tuvo, pero la presión hace que afloren en él inseguridades y termina recurriendo a las tácticas de espionaje y paranoia que aprendió del mismísimo Jack Byrnes",
-      "metadata": {
-        "duration": 105,
-        "classification": "APTA",
-        "classificationDescription": "Apta para todo público.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-24",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/19ade4db-cacb-4f2d-b3ab-028756a4d468/la-nueva-focker",
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "16:10",
-          "format": "2D Esp",
-          "room": "SALA 1"
-        }
-      ]
-    },
-    {
-      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
-      "title": "Duna: Parte Tres",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
-      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
-      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
-      "metadata": {
-        "duration": 150,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-12-15",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "18:55",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "21:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "19:25",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "21:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "19:25",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "21:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "19:25",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "19:25",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "19:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:10",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "22:10",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "19:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "22:10",
-          "format": "2D Sub",
-          "room": "SALA 3"
         }
       ]
     }
