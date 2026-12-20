@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:59:18.329Z",
+  "generatedAt": "2026-12-20T06:21:41.124Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-20T00:59:18.329Z",
+      "updatedAt": "2026-12-20T06:21:41.124Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-20T00:59:18.329Z",
+      "updatedAt": "2026-12-20T06:21:41.124Z",
       "ok": true
     }
   ],
@@ -101,13 +101,6 @@
           "format": "3D Español",
           "room": "SALA 1",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc9380c-be90-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "22:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=335a7946-f7f5-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-20",
@@ -433,13 +426,6 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/duna-parte-tres?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "21:45",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=72430b31-f2fd-11f1-8772-026b70720c6d"
-        },
-        {
           "date": "2026-12-20",
           "time": "18:45",
           "format": "VIP 2D Español",
@@ -597,6 +583,76 @@
       }
     },
     {
+      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "genre": "Animación",
+      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
+      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "metadata": {
+        "duration": 110,
+        "classification": "Apta + 6",
+        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-26",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
+      "sessions": [
+        {
+          "date": "2026-12-20",
+          "time": "14:35",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "13:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "13:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "13:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
       "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
       "title": "Avengers: Doomsday",
       "genre": "Acción, Aventura",
@@ -616,12 +672,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "22:30",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
         {
           "date": "2026-12-20",
           "time": "14:50",
@@ -853,76 +903,6 @@
         {
           "date": "2026-12-23",
           "time": "22:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        }
-      ]
-    },
-    {
-      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "genre": "Animación",
-      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
-      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "metadata": {
-        "duration": 110,
-        "classification": "Apta + 6",
-        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-26",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "14:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "17:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "13:55",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "17:10",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "13:55",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "17:10",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "13:55",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "17:10",
           "format": "2D Esp",
           "room": "SALA 4"
         }
