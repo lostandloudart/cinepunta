@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:24:55.403Z",
+  "generatedAt": "2026-12-21T02:07:31.984Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-20T22:24:55.403Z",
+      "updatedAt": "2026-12-21T02:07:31.984Z",
       "ok": true
     },
     {
@@ -25,96 +25,40 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-20T22:24:55.403Z",
+      "updatedAt": "2026-12-21T02:07:31.984Z",
       "ok": true
     }
   ],
   "movies": [
     {
-      "id": "life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7",
+      "id": "life-1f32a51f-f567-11f1-8772-026b70720c6d",
       "title": "AVENGERS: DOOMSDAY",
       "genre": "Acción",
-      "poster": "posters/life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7.jpg",
+      "poster": "posters/life-1f32a51f-f567-11f1-8772-026b70720c6d.jpg",
       "trailer": "https://www.youtube.com/watch?v=Oy2hJlF9ob8",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/avengers-doomsday?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-20",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc7b0ea-be90-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
           "date": "2026-12-21",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06c8f3f6-be91-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc82852-be90-11f1-a4cc-12b3fcdc08e7"
+          "time": "15:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3bfaedfa-f7f5-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-22",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06c98a7c-be91-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc8c3e8-be90-11f1-a4cc-12b3fcdc08e7"
+          "time": "15:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3bfc4b8f-f7f5-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-23",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06ca1901-be91-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc9380c-be90-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:00",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2c97e57b-be91-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc7b0ea-be90-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5308d-bb34-11f1-9fd4-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "22:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=335be574-f7f5-11f1-8772-026b70720c6d"
+          "time": "15:30",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=3bfcedf1-f7f5-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-21",
@@ -347,21 +291,14 @@
       }
     },
     {
-      "id": "life-d6952c89-8c15-11f1-9fd4-12b3fcdc08e7",
+      "id": "life-9e2210cc-ad3d-11f1-9fd4-12b3fcdc08e7",
       "title": "DUNA: PARTE TRES",
       "genre": "Acción",
-      "poster": "posters/life-d6952c89-8c15-11f1-9fd4-12b3fcdc08e7.jpg",
+      "poster": "posters/life-9e2210cc-ad3d-11f1-9fd4-12b3fcdc08e7.jpg",
       "trailer": null,
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/duna-parte-tres?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "21:45",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7243885f-f2fd-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2026-12-21",
           "time": "18:45",
@@ -492,296 +429,6 @@
       }
     },
     {
-      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
-      "title": "Duna: Parte Tres",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
-      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
-      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
-      "metadata": {
-        "duration": 150,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-12-15",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "19:25",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "19:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:10",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "22:10",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "19:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "22:10",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        }
-      ]
-    },
-    {
-      "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
-      "title": "Avengers: Doomsday",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-a6b41f2e-ff20-476c-851a-6161a5c19d65.jpg",
-      "trailer": "https://www.youtube.com/watch?v=jyoTi0gPgNY",
-      "summary": "La historia sigue al Doctor Doom emergiendo como la mayor amenaza del multiverso, poniendo en jaque a todas las realidades. Los Avengers, junto a los Cuatro Fantásticos y otros héroes clave, deberán unirse por primera vez a gran escala en un conflicto que prepara el terreno para el gran evento multiversal que culminará en 'Avengers: Secret Wars'.",
-      "metadata": {
-        "duration": 150,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-12-16",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "21:30",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:50",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "22:30",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "14:05",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "15:50",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "16:00",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "16:20",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "18:55",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "19:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:00",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:30",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "14:05",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "15:50",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "16:00",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "16:20",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "18:55",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "22:00",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "22:30",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "22:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "14:05",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "15:50",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:00",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:20",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "18:55",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "19:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "22:00",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "22:30",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "22:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        }
-      ]
-    },
-    {
       "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
       "title": "Hechizo: Bienvenidos a Hexe",
       "genre": "Animación",
@@ -836,6 +483,266 @@
           "time": "17:10",
           "format": "2D Esp",
           "room": "SALA 4"
+        }
+      ]
+    },
+    {
+      "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
+      "title": "Avengers: Doomsday",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-a6b41f2e-ff20-476c-851a-6161a5c19d65.jpg",
+      "trailer": "https://www.youtube.com/watch?v=jyoTi0gPgNY",
+      "summary": "La historia sigue al Doctor Doom emergiendo como la mayor amenaza del multiverso, poniendo en jaque a todas las realidades. Los Avengers, junto a los Cuatro Fantásticos y otros héroes clave, deberán unirse por primera vez a gran escala en un conflicto que prepara el terreno para el gran evento multiversal que culminará en 'Avengers: Secret Wars'.",
+      "metadata": {
+        "duration": 150,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-12-16",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
+      "sessions": [
+        {
+          "date": "2026-12-21",
+          "time": "14:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "15:50",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "16:00",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "16:20",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:55",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "19:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "19:25",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:00",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:30",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "15:50",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:00",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:20",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:55",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:25",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:00",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:30",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "15:50",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:00",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:20",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "18:55",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:25",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:00",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:30",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
+      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
+      "title": "Duna: Parte Tres",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
+      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
+      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
+      "metadata": {
+        "duration": 150,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-12-15",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
+      "sessions": [
+        {
+          "date": "2026-12-21",
+          "time": "19:35",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:10",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:35",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:10",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:35",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:10",
+          "format": "2D Sub",
+          "room": "SALA 3"
         }
       ]
     }
