@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:58:52.248Z",
+  "generatedAt": "2026-12-22T01:26:58.451Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-21T18:58:52.248Z",
+      "updatedAt": "2026-12-22T01:26:58.451Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-21T18:58:52.248Z",
+      "updatedAt": "2026-12-22T01:26:58.451Z",
       "ok": true
     }
   ],
@@ -39,27 +39,6 @@
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/avengers-doomsday?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "15:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=23dbdc22-f7f5-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "18:15",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=5252319b-f7f5-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=335ef310-f7f5-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2026-12-22",
           "time": "15:45",
@@ -199,69 +178,6 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fdc936-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "15:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=23dbdc22-f7f5-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=06c8f3f6-be91-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "17:45",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1a01a101-be91-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "18:15",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=5252319b-f7f5-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "18:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2ad2b163-f7f5-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:00",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2c987d10-be91-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=efc82852-be90-11f1-a4cc-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=bfe5b576-bb34-11f1-9fd4-12b3fcdc08e7"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:00",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=335ef310-f7f5-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-22",
@@ -426,10 +342,10 @@
         },
         {
           "date": "2026-12-25",
-          "time": "18:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f8f6b3-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:45",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f9409d-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-25",
@@ -461,14 +377,28 @@
         },
         {
           "date": "2026-12-26",
-          "time": "14:30",
+          "time": "00:15",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=32269806-fd7d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "00:15",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=521f14d2-fd7d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "14:45",
           "format": "4D Español",
           "room": "SALA 1 / 4D ",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f9b220-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-26",
-          "time": "14:30",
+          "time": "14:45",
           "format": "3D Español",
           "room": "SALA 1",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fac72c-fd6d-11f1-8772-026b70720c6d"
@@ -510,10 +440,10 @@
         },
         {
           "date": "2026-12-26",
-          "time": "18:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f9f9d4-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:45",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fa57e0-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-26",
@@ -545,14 +475,14 @@
         },
         {
           "date": "2026-12-27",
-          "time": "14:30",
+          "time": "14:45",
           "format": "3D Español",
           "room": "SALA 1",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fc316c-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-27",
-          "time": "14:30",
+          "time": "14:45",
           "format": "4D Español",
           "room": "SALA 1 / 4D ",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fc56bb-fd6d-11f1-8772-026b70720c6d"
@@ -594,10 +524,10 @@
         },
         {
           "date": "2026-12-27",
-          "time": "18:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fb1fde-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:45",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fbd14d-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-27",
@@ -626,6 +556,20 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fbaa5d-fd6d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "14:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12a260b6-fd71-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "14:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=50b1dc9b-fd71-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-28",
@@ -664,10 +608,10 @@
         },
         {
           "date": "2026-12-28",
-          "time": "18:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fca65f-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:45",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fcf4ff-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-28",
@@ -696,6 +640,20 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fccd33-fd6d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12a30dd4-fd71-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:45",
+          "format": "4D Español",
+          "room": "SALA 1 / 4D ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=50b29819-fd71-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-29",
@@ -734,10 +692,10 @@
         },
         {
           "date": "2026-12-29",
-          "time": "18:50",
-          "format": "2D Subtitulada",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fda1a9-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:45",
+          "format": "VIP 2D Subtitulada",
+          "room": "SALA 3 VIP ",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fded8d-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-29",
@@ -797,18 +755,39 @@
       "url": "https://www.lifecinemas.com.uy/pelicula/duna-parte-tres?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2026-12-21",
-          "time": "18:45",
-          "format": "VIP 2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=40da6059-f7f5-11f1-8772-026b70720c6d"
+          "date": "2026-12-25",
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f8f6b3-fd6d-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-21",
-          "time": "21:45",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=7243ff71-f2fd-11f1-8772-026b70720c6d"
+          "date": "2026-12-26",
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f9f9d4-fd6d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fb1fde-fd6d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fca65f-fd6d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fda1a9-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-22",
@@ -840,10 +819,10 @@
         },
         {
           "date": "2026-12-25",
-          "time": "18:45",
-          "format": "VIP 2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f9409d-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f8f6b3-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-25",
@@ -854,10 +833,10 @@
         },
         {
           "date": "2026-12-26",
-          "time": "18:45",
-          "format": "VIP 2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fa57e0-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9f9f9d4-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-26",
@@ -868,10 +847,10 @@
         },
         {
           "date": "2026-12-27",
-          "time": "18:45",
-          "format": "VIP 2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fbd14d-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fb1fde-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-27",
@@ -882,10 +861,10 @@
         },
         {
           "date": "2026-12-28",
-          "time": "18:45",
-          "format": "VIP 2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fcf4ff-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fca65f-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-28",
@@ -896,10 +875,10 @@
         },
         {
           "date": "2026-12-29",
-          "time": "18:45",
-          "format": "VIP 2D Español",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fded8d-fd6d-11f1-8772-026b70720c6d"
+          "time": "18:50",
+          "format": "2D Español",
+          "room": "SALA 2",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fda1a9-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-29",
@@ -936,13 +915,6 @@
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/hechizo-bienvenidos-a-hexe?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "15:40",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=4c30c5f8-f7f5-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2026-12-22",
           "time": "15:40",
@@ -984,13 +956,6 @@
           "format": "2D Español",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe00a9-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "15:40",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=4c30c5f8-f7f5-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-22",
@@ -1071,42 +1036,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "16:00",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "16:20",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "18:55",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "19:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:00",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
         {
           "date": "2026-12-21",
           "time": "22:30",
@@ -1262,12 +1191,6 @@
       "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
       "sessions": [
         {
-          "date": "2026-12-21",
-          "time": "17:10",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
           "date": "2026-12-22",
           "time": "13:55",
           "format": "3D Esp",
@@ -1313,18 +1236,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "19:35",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "22:10",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
         {
           "date": "2026-12-22",
           "time": "19:35",
