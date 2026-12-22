@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:55:43.187Z",
+  "generatedAt": "2026-12-22T16:47:41.001Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-22T08:55:43.187Z",
+      "updatedAt": "2026-12-22T16:47:41.001Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-22T08:55:43.187Z",
+      "updatedAt": "2026-12-22T16:47:41.001Z",
       "ok": true
     }
   ],
@@ -1129,6 +1129,66 @@
           "time": "17:10",
           "format": "2D Esp",
           "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "14:15",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "17:15",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "14:15",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "17:15",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "14:15",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "17:15",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:15",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "17:15",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "14:15",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "17:15",
+          "format": "3D Esp",
+          "room": "SALA 3"
         }
       ]
     },
@@ -1271,6 +1331,282 @@
           "time": "22:40",
           "format": "2D Esp",
           "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:10",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "21:50",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "22:15",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "23:00",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "14:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "23:00",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "14:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "23:00",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "14:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "23:00",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "23:00",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "14:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "23:00",
+          "format": "3D Esp",
+          "room": "SALA 1"
         }
       ]
     },
@@ -1317,6 +1653,160 @@
           "time": "22:10",
           "format": "2D Sub",
           "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "18:45",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "22:45",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "16:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:10",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "22:45",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "16:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "19:10",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "22:45",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "16:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:10",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "22:45",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:10",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:45",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "16:05",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:10",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "22:45",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        }
+      ]
+    },
+    {
+      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
+      "title": "Los Juegos del Hambre Amanece Cosecha",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
+      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "metadata": {
+        "duration": 160,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-18",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "16:40",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "16:40",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "16:40",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:40",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "16:40",
+          "format": "2D Sub",
+          "room": "SALA 1"
         }
       ]
     }
