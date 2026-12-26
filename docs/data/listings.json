@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:02:03.033Z",
+  "generatedAt": "2026-12-26T10:01:38.535Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-26T03:02:03.033Z",
+      "updatedAt": "2026-12-26T10:01:38.535Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-26T03:02:03.033Z",
+      "updatedAt": "2026-12-26T10:01:38.535Z",
       "ok": true
     }
   ],
@@ -39,13 +39,6 @@
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/avengers-doomsday?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-26",
-          "time": "00:15",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=32269806-fd7d-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2026-12-26",
           "time": "14:45",
@@ -150,20 +143,6 @@
           "format": "3D Español",
           "room": "SALA 1",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9ff4464-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-26",
-          "time": "00:15",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=32269806-fd7d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-26",
-          "time": "00:15",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=521f14d2-fd7d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-26",
