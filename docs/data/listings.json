@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:48:35.515Z",
+  "generatedAt": "2026-12-27T23:56:07.564Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-27T19:48:35.515Z",
+      "updatedAt": "2026-12-27T23:56:07.564Z",
       "ok": true
     },
     {
@@ -25,124 +25,47 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-27T19:48:35.515Z",
+      "updatedAt": "2026-12-27T23:56:07.564Z",
       "ok": true
     }
   ],
   "movies": [
     {
-      "id": "life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7",
+      "id": "life-617b7d4f-e595-11f0-98bc-12ef3739f737",
       "title": "AVENGERS: DOOMSDAY",
       "genre": "Acción",
-      "poster": "posters/life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7.jpg",
+      "poster": "posters/life-617b7d4f-e595-11f0-98bc-12ef3739f737.jpg",
       "trailer": "https://www.youtube.com/watch?v=Oy2hJlF9ob8",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/avengers-doomsday?complex=Punta+del+Este",
       "sessions": [
         {
           "date": "2026-12-27",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fae981-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fc4321-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "14:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12a260b6-fd71-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fc6dad-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fd55b1-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "14:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12a30dd4-fd71-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fd6860-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe4a90-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "14:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12a3b220-fd71-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe5d9a-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "21:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9ff4464-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fae981-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "17:45",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9faf9cb-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "18:15",
-          "format": "2D Español",
+          "time": "21:30",
+          "format": "2D Subtitulada",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fbf9a2-fd6d-11f1-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fc1e88-fd6d-11f1-8772-026b70720c6d"
         },
         {
-          "date": "2026-12-27",
-          "time": "18:45",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fbd14d-fd6d-11f1-8772-026b70720c6d"
+          "date": "2026-12-28",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fd4285-fd6d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe38e2-fd6d-11f1-8772-026b70720c6d"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "21:30",
+          "format": "2D Subtitulada",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9ff2dea-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-27",
@@ -455,13 +378,6 @@
       "sessions": [
         {
           "date": "2026-12-27",
-          "time": "18:50",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fb1fde-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-27",
           "time": "21:45",
           "format": "VIP 2D Subtitulada",
           "room": "SALA 3 VIP ",
@@ -597,66 +513,186 @@
       }
     },
     {
-      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "genre": "Animación",
-      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
-      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
+      "title": "Avengers: Doomsday",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-a6b41f2e-ff20-476c-851a-6161a5c19d65.jpg",
+      "trailer": "https://www.youtube.com/watch?v=jyoTi0gPgNY",
+      "summary": "La historia sigue al Doctor Doom emergiendo como la mayor amenaza del multiverso, poniendo en jaque a todas las realidades. Los Avengers, junto a los Cuatro Fantásticos y otros héroes clave, deberán unirse por primera vez a gran escala en un conflicto que prepara el terreno para el gran evento multiversal que culminará en 'Avengers: Secret Wars'.",
       "metadata": {
-        "duration": 110,
-        "classification": "Apta + 6",
-        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
+        "duration": 150,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
         "directors": [],
         "cast": [],
-        "releaseDate": "2026-11-26",
+        "releaseDate": "2026-12-16",
         "originalTitle": "",
         "language": ""
       },
       "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
+      "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
       "sessions": [
         {
           "date": "2026-12-27",
-          "time": "17:15",
-          "format": "3D Esp",
-          "room": "SALA 3"
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
         },
         {
-          "date": "2026-12-28",
-          "time": "14:15",
+          "date": "2026-12-27",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "23:00",
           "format": "3D Esp",
           "room": "SALA 1"
         },
         {
           "date": "2026-12-28",
-          "time": "17:15",
+          "time": "14:10",
           "format": "3D Esp",
           "room": "SALA 3"
         },
         {
-          "date": "2026-12-29",
-          "time": "14:15",
+          "date": "2026-12-28",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "23:00",
           "format": "3D Esp",
           "room": "SALA 1"
         },
         {
           "date": "2026-12-29",
-          "time": "17:15",
+          "time": "14:10",
           "format": "3D Esp",
           "room": "SALA 3"
         },
         {
-          "date": "2026-12-30",
-          "time": "14:15",
+          "date": "2026-12-29",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "23:00",
           "format": "3D Esp",
           "room": "SALA 1"
         },
         {
           "date": "2026-12-30",
-          "time": "17:15",
+          "time": "14:10",
           "format": "3D Esp",
           "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "16:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:25",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:55",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "22:15",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "22:30",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "23:00",
+          "format": "3D Esp",
+          "room": "SALA 1"
         }
       ]
     },
@@ -682,12 +718,6 @@
       "sessions": [
         {
           "date": "2026-12-27",
-          "time": "19:10",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-27",
           "time": "22:45",
           "format": "2D Sub",
           "room": "SALA 3"
@@ -749,204 +779,60 @@
       ]
     },
     {
-      "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
-      "title": "Avengers: Doomsday",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-a6b41f2e-ff20-476c-851a-6161a5c19d65.jpg",
-      "trailer": "https://www.youtube.com/watch?v=jyoTi0gPgNY",
-      "summary": "La historia sigue al Doctor Doom emergiendo como la mayor amenaza del multiverso, poniendo en jaque a todas las realidades. Los Avengers, junto a los Cuatro Fantásticos y otros héroes clave, deberán unirse por primera vez a gran escala en un conflicto que prepara el terreno para el gran evento multiversal que culminará en 'Avengers: Secret Wars'.",
+      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "genre": "Animación",
+      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
+      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "metadata": {
-        "duration": 150,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "duration": 110,
+        "classification": "Apta + 6",
+        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
         "directors": [],
         "cast": [],
-        "releaseDate": "2026-12-16",
+        "releaseDate": "2026-11-26",
         "originalTitle": "",
         "language": ""
       },
       "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
+      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
       "sessions": [
         {
-          "date": "2026-12-27",
-          "time": "19:25",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "19:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "19:55",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "22:15",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "22:30",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "23:00",
+          "date": "2026-12-28",
+          "time": "14:15",
           "format": "3D Esp",
           "room": "SALA 1"
         },
         {
           "date": "2026-12-28",
-          "time": "14:10",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "16:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "19:25",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "19:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "19:55",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "22:15",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "22:30",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "23:00",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "14:10",
+          "time": "17:15",
           "format": "3D Esp",
           "room": "SALA 3"
         },
         {
           "date": "2026-12-29",
-          "time": "16:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "19:25",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "19:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "19:55",
+          "time": "14:15",
           "format": "3D Esp",
           "room": "SALA 1"
         },
         {
           "date": "2026-12-29",
-          "time": "22:15",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "22:30",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "23:00",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "14:10",
+          "time": "17:15",
           "format": "3D Esp",
           "room": "SALA 3"
         },
         {
           "date": "2026-12-30",
-          "time": "16:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
+          "time": "14:15",
+          "format": "3D Esp",
+          "room": "SALA 1"
         },
         {
           "date": "2026-12-30",
-          "time": "19:25",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "19:40",
-          "format": "2D Sub",
+          "time": "17:15",
+          "format": "3D Esp",
           "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "19:55",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "22:15",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "22:30",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "23:00",
-          "format": "3D Esp",
-          "room": "SALA 1"
         }
       ]
     },
