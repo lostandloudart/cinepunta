@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:55:34.950Z",
+  "generatedAt": "2026-12-29T09:38:10.231Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-29T01:55:34.950Z",
+      "updatedAt": "2026-12-29T09:38:10.231Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-29T01:55:34.950Z",
+      "updatedAt": "2026-12-29T09:38:10.231Z",
       "ok": true
     }
   ],
@@ -399,12 +399,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
       "sessions": [
-        {
-          "date": "2026-12-28",
-          "time": "23:00",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
         {
           "date": "2026-12-29",
           "time": "14:10",
