@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:12:32.656Z",
+  "generatedAt": "2026-12-30T21:25:51.440Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2026-12-30T15:12:32.656Z",
+      "updatedAt": "2026-12-30T21:25:51.440Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2026-12-30T15:12:32.656Z",
+      "updatedAt": "2026-12-30T21:25:51.440Z",
       "ok": true
     }
   ],
@@ -440,20 +440,6 @@
       "sessions": [
         {
           "date": "2026-12-30",
-          "time": "12:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=223aa99f-fd89-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "15:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe83b1-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
           "time": "18:15",
           "format": "2D Español",
           "room": "SALA 4",
@@ -542,55 +528,6 @@
           "format": "2D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=e7b42edd-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "12:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=223aa99f-fd89-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "14:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12a3b220-fd71-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "14:45",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=50b3408c-fd71-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "15:30",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fecff3-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "15:45",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe83b1-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "17:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe5d9a-fd6d-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "17:45",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fe7056-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2026-12-30",
@@ -1171,7 +1108,7 @@
       "summary": "Red, el pájaro más gruñón, enfrenta el desafío más caótico de su vida: la paternidad, cuidando a sus tres hijos con la ayuda de sus amigos. Pero la tranquilidad dura poco: una nueva amenaza pone en peligro la isla, y para salvar a todos los que ama tendrá que sacar su lado heroico y su instinto de padre. Una aventura llena de humor y corazón para toda la familia, y un estreno que llega a cines Life para disfrute de chicos y grandes en plenas vacaciones de verano. Dirigida por John Rice, es la tercera entrega de la saga. Revisá nuestra cartelera de cine y aprovechá nuestros 2x1 en entradas con Brou, Antel, Anda y Pronto o 50% de BBVA.",
       "metadata": {
         "duration": 96,
-        "classification": "EN ESPERA DE CALIFICACIÓN",
+        "classification": "APTA",
         "classificationDescription": "",
         "originalTitle": "THE ANGRY BIRDS MOVIE 3",
         "releaseDate": "2027-01-06",
@@ -1191,20 +1128,6 @@
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/hechizo-bienvenidos-a-hexe?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2026-12-30",
-          "time": "13:15",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=30d96440-fd89-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "15:40",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fef511-fd6d-11f1-8772-026b70720c6d"
-        },
         {
           "date": "2027-01-02",
           "time": "16:15",
@@ -1232,20 +1155,6 @@
           "format": "2D Español",
           "room": "SALA 4",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fb54d2e3-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "13:15",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=30d96440-fd89-11f1-8772-026b70720c6d"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "15:40",
-          "format": "2D Español",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f9fef511-fd6d-11f1-8772-026b70720c6d"
         },
         {
           "date": "2027-01-02",
@@ -1293,6 +1202,106 @@
       }
     },
     {
+      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
+      "title": "Duna: Parte Tres",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
+      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
+      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
+      "metadata": {
+        "duration": 150,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-12-15",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "time": "19:10",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "22:45",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "19:35",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "22:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "23:00",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
       "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
       "title": "Avengers: Doomsday",
       "genre": "Acción, Aventura",
@@ -1312,24 +1321,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
       "sessions": [
-        {
-          "date": "2026-12-30",
-          "time": "13:15",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "14:10",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "16:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
         {
           "date": "2026-12-30",
           "time": "19:25",
@@ -1573,264 +1564,6 @@
       ]
     },
     {
-      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "genre": "Animación",
-      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
-      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "metadata": {
-        "duration": 110,
-        "classification": "Apta + 6",
-        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-26",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "time": "13:25",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "14:15",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "17:15",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "14:25",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:10",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "14:25",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "17:10",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "14:25",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "17:10",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "14:25",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "17:10",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "15:10",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "17:10",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        }
-      ]
-    },
-    {
-      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
-      "title": "Duna: Parte Tres",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
-      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
-      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
-      "metadata": {
-        "duration": 150,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-12-15",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "time": "16:05",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "19:10",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "22:45",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:55",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "23:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "19:55",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "23:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "19:55",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "23:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "19:55",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "23:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "23:00",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        }
-      ]
-    },
-    {
-      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
-      "title": "Los Juegos del Hambre Amanece Cosecha",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
-      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
-      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "metadata": {
-        "duration": 160,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-11-18",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "time": "16:40",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "16:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "16:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "16:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "16:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        }
-      ]
-    },
-    {
       "id": "este-a8a8895f-e578-4f61-b67b-92f163f68bca",
       "title": "Jumanji: En El Mundo Real",
       "genre": "Acción, Aventura",
@@ -1985,6 +1718,134 @@
       ]
     },
     {
+      "id": "este-60da3949-cb28-4038-8d93-3e6ac9e419a8",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "genre": "Animación",
+      "poster": "posters/este-60da3949-cb28-4038-8d93-3e6ac9e419a8.jpg",
+      "trailer": "https://www.youtube.com/watch?v=9NpBMpYzZaw",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "metadata": {
+        "duration": 110,
+        "classification": "Apta + 6",
+        "classificationDescription": "Apta para mayores de 6 años. Presentar cedula de identidad. Menores de 6 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-26",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/60da3949-cb28-4038-8d93-3e6ac9e419a8/hechizo-bienvenidos-a-hexe",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "14:25",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "17:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:25",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "14:25",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "17:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "14:25",
+          "format": "3D Esp",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "17:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "15:10",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "17:10",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        }
+      ]
+    },
+    {
+      "id": "este-329b549b-2660-4e0b-82f6-dc91f4b4af48",
+      "title": "Los Juegos del Hambre Amanece Cosecha",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-329b549b-2660-4e0b-82f6-dc91f4b4af48.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aFN4Vuz7sfo",
+      "summary": "Ambientada en un Panem postapocalíptico, la precuela de Los Juegos Del Hambre nos hace retroceder varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la niña seleccionada como tributo del empobrecido Distrito 12. La joven sorprenderá a todos al cantar en la ceremonia de inauguración de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "metadata": {
+        "duration": 160,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-11-18",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/329b549b-2660-4e0b-82f6-dc91f4b4af48/los-juegos-del-hambre-amanece-cosecha",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "16:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "16:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "16:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "16:40",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
       "id": "este-6ffb9d25-39bb-47b0-96bb-6187f1f0fdc6",
       "title": "Angry Birds 3: La Película",
       "genre": "Animación",
@@ -1993,8 +1854,8 @@
       "summary": "Un Angry Bird se enfrentará al mayor reto de su vida, la paternidad… y, de paso, salvará el mundo.",
       "metadata": {
         "duration": 100,
-        "classification": "Sin Calificar",
-        "classificationDescription": "Restringida para mayores de 18 años hasta su calificación.",
+        "classification": "APTA",
+        "classificationDescription": "Apta para todo público.",
         "directors": [],
         "cast": [],
         "releaseDate": "2027-01-06",
