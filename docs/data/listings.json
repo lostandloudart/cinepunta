@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:26:31.058Z",
+  "generatedAt": "2027-01-01T23:39:56.191Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2027-01-01T17:26:31.058Z",
+      "updatedAt": "2027-01-01T23:39:56.191Z",
       "ok": true
     },
     {
@@ -25,7 +25,7 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2027-01-01T17:26:31.058Z",
+      "updatedAt": "2027-01-01T23:39:56.191Z",
       "ok": true
     }
   ],
@@ -39,20 +39,6 @@
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/jumanji-en-el-mundo-real?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "17:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=23345734-02fa-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122e4e6d-02e0-11f2-8772-026b70720c6d"
-        },
         {
           "date": "2027-01-01",
           "time": "23:00",
@@ -164,34 +150,6 @@
           "format": "3D Español",
           "room": "SALA 2",
           "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ebb2ee2f-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=23345734-02fa-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:10",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=2ae9f6dc-02fa-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122e4e6d-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:00",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122e6518-02e0-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-01",
@@ -430,146 +388,55 @@
       }
     },
     {
-      "id": "life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7",
+      "id": "life-617b7d4f-e595-11f0-98bc-12ef3739f737",
       "title": "AVENGERS: DOOMSDAY",
       "genre": "Acción",
-      "poster": "posters/life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7.jpg",
+      "poster": "posters/life-617b7d4f-e595-11f0-98bc-12ef3739f737.jpg",
       "trailer": "https://www.youtube.com/watch?v=Oy2hJlF9ob8",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/avengers-doomsday?complex=Punta+del+Este",
       "sessions": [
         {
           "date": "2027-01-01",
-          "time": "18:45",
-          "format": "3D Español",
+          "time": "22:00",
+          "format": "2D Subtitulada",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ec16a-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ef77c-02e0-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ee3f5-02e0-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-02",
-          "time": "14:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b5909e96-02f0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "18:45",
-          "format": "3D Español",
+          "time": "22:00",
+          "format": "2D Subtitulada",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122fca49-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "22:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1230012a-02e0-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122fe50b-02e0-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-03",
-          "time": "14:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44e2e46-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "18:45",
-          "format": "3D Español",
+          "time": "22:00",
+          "format": "2D Subtitulada",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fef8659c-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "22:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12c93e00-02f5-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=027f76c5-02f5-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-04",
-          "time": "14:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44e9f39-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "18:45",
-          "format": "3D Español",
+          "time": "22:00",
+          "format": "2D Subtitulada",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fef8f17d-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "22:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12cb26ad-02f5-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0280271e-02f5-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-05",
-          "time": "14:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44f01d1-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "18:45",
-          "format": "3D Español",
+          "time": "22:00",
+          "format": "2D Subtitulada",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fef984d7-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "22:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12cf85b0-02f5-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0280f92e-02f5-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-06",
-          "time": "14:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44f65db-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "22:45",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12d35187-02f5-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:45",
-          "format": "3D Español",
+          "time": "22:30",
+          "format": "2D Subtitulada",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ec16a-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:10",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122eaec0-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:50",
-          "format": "2D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122e788e-02e0-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b0c95aef-02f8-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-01",
@@ -1230,18 +1097,6 @@
       "sessions": [
         {
           "date": "2027-01-01",
-          "time": "19:05",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:15",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-01",
           "time": "22:00",
           "format": "4D Esp",
           "room": "SALA 2"
@@ -1456,12 +1311,6 @@
       "sessions": [
         {
           "date": "2027-01-01",
-          "time": "19:25",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-01",
           "time": "22:10",
           "format": "3D Esp",
           "room": "SALA 1"
@@ -1608,12 +1457,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
       "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "19:35",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
         {
           "date": "2027-01-01",
           "time": "22:40",
