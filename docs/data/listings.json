@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:39:56.191Z",
+  "generatedAt": "2027-01-02T06:20:14.654Z",
   "sources": [
     {
       "id": "life",
@@ -12,7 +12,7 @@
       "lng": -54.9343,
       "locationSource": "https://www.lifecinemas.com.uy/complexs",
       "url": "https://www.lifecinemas.com.uy/?complex=Punta+del+Este",
-      "updatedAt": "2027-01-01T23:39:56.191Z",
+      "updatedAt": "2027-01-02T06:20:14.654Z",
       "ok": true
     },
     {
@@ -25,138 +25,54 @@
       "lng": -54.96308127424616,
       "locationSource": "https://atlanticoshopping.com.uy/contacto/",
       "url": "https://www.cinesdeleste.com.uy/",
-      "updatedAt": "2027-01-01T23:39:56.191Z",
+      "updatedAt": "2027-01-02T06:20:14.654Z",
       "ok": true
     }
   ],
   "movies": [
     {
-      "id": "life-18e6b2ec-02e8-11f2-8772-026b70720c6d",
+      "id": "life-18df1b99-02e8-11f2-8772-026b70720c6d",
       "title": "JUMANJI EN EL MUNDO REAL",
       "genre": "Aventura",
-      "poster": "posters/life-18e6b2ec-02e8-11f2-8772-026b70720c6d.jpg",
+      "poster": "posters/life-18df1b99-02e8-11f2-8772-026b70720c6d.jpg",
       "trailer": null,
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/jumanji-en-el-mundo-real?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2027-01-01",
-          "time": "23:00",
-          "format": "3D Español",
+          "date": "2027-01-02",
+          "time": "14:05",
+          "format": "2D Español",
           "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122e9e27-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=22276041-02ee-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "20:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ec8fb630-02ec-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "23:00",
-          "format": "3D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122f8e89-02e0-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=db8c67ec-02ee-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-03",
-          "time": "17:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c941af74-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "20:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=cc5e9922-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "23:00",
-          "format": "3D Español",
+          "time": "14:05",
+          "format": "2D Español",
           "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ebb0bfbc-02f4-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=dea5dd7f-02f4-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-04",
-          "time": "17:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c9423a83-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "20:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=cc5f3944-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "23:00",
-          "format": "3D Español",
+          "time": "14:05",
+          "format": "2D Español",
           "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ebb17b00-02f4-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=dea64d3b-02f4-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-05",
-          "time": "17:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c942c887-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "20:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=cc5fccf9-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "23:00",
-          "format": "3D Español",
+          "time": "14:05",
+          "format": "2D Español",
           "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ebb23560-02f4-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=dea6ad0f-02f4-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-06",
-          "time": "17:10",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c9434dc6-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "20:00",
-          "format": "3D Español",
-          "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=cc605d08-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "23:00",
-          "format": "3D Español",
+          "time": "14:05",
+          "format": "2D Español",
           "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=ebb2ee2f-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "23:00",
-          "format": "3D Español",
-          "room": "SALA 2",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122e9e27-02e0-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=dea70dc3-02f4-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-02",
@@ -388,76 +304,111 @@
       }
     },
     {
-      "id": "life-617b7d4f-e595-11f0-98bc-12ef3739f737",
+      "id": "life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7",
       "title": "AVENGERS: DOOMSDAY",
       "genre": "Acción",
-      "poster": "posters/life-617b7d4f-e595-11f0-98bc-12ef3739f737.jpg",
+      "poster": "posters/life-bcb9d477-bb33-11f1-9fd4-12b3fcdc08e7.jpg",
       "trailer": "https://www.youtube.com/watch?v=Oy2hJlF9ob8",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/avengers-doomsday?complex=Punta+del+Este",
       "sessions": [
         {
-          "date": "2027-01-01",
-          "time": "22:00",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ee3f5-02e0-11f2-8772-026b70720c6d"
+          "date": "2027-01-02",
+          "time": "14:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b5909e96-02f0-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-02",
-          "time": "22:00",
-          "format": "2D Subtitulada",
+          "time": "18:45",
+          "format": "3D Español",
           "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122fe50b-02e0-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122fca49-02e0-11f2-8772-026b70720c6d"
         },
         {
-          "date": "2027-01-03",
-          "time": "22:00",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=027f76c5-02f5-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "22:00",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0280271e-02f5-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "22:00",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=0280f92e-02f5-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "22:30",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=b0c95aef-02f8-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:00",
-          "format": "2D Subtitulada",
-          "room": "SALA 4",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ee3f5-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:45",
-          "format": "4D Español",
-          "room": "SALA 1 / 4D ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122e8c78-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "time": "22:45",
           "format": "3D Español",
           "room": "SALA 1",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ef77c-02e0-11f2-8772-026b70720c6d"
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=1230012a-02e0-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44e2e46-02f4-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "18:45",
+          "format": "3D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fef8659c-02f4-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "22:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12c93e00-02f5-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "14:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44e9f39-02f4-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "18:45",
+          "format": "3D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fef8f17d-02f4-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "22:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12cb26ad-02f5-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "14:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44f01d1-02f4-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:45",
+          "format": "3D Español",
+          "room": "SALA 4",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=fef984d7-02f4-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "22:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12cf85b0-02f5-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "14:00",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=c44f65db-02f4-11f2-8772-026b70720c6d"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "22:45",
+          "format": "3D Español",
+          "room": "SALA 1",
+          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=12d35187-02f5-11f2-8772-026b70720c6d"
         },
         {
           "date": "2027-01-02",
@@ -823,63 +774,14 @@
       }
     },
     {
-      "id": "life-b8d3b355-ad3c-11f1-9fd4-12b3fcdc08e7",
+      "id": "life-d6952c89-8c15-11f1-9fd4-12b3fcdc08e7",
       "title": "DUNA: PARTE TRES",
       "genre": "Acción",
-      "poster": "posters/life-b8d3b355-ad3c-11f1-9fd4-12b3fcdc08e7.jpg",
+      "poster": "posters/life-d6952c89-8c15-11f1-9fd4-12b3fcdc08e7.jpg",
       "trailer": "https://www.youtube.com/watch?v=a8OChYTwrfk",
       "source": "life",
       "url": "https://www.lifecinemas.com.uy/pelicula/duna-parte-tres?complex=Punta+del+Este",
       "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "22:20",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ed3d6-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "22:20",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122fd81f-02e0-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "22:20",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f85c8c27-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "22:20",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f85d4b7a-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "22:20",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f85e0410-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "22:20",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=f85eb2f8-02f4-11f2-8772-026b70720c6d"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:20",
-          "format": "VIP 2D Subtitulada",
-          "room": "SALA 3 VIP ",
-          "ticketUrl": "https://www.lifecinemas.com.uy/seats?scheduleId=122ed3d6-02e0-11f2-8772-026b70720c6d"
-        },
         {
           "date": "2027-01-02",
           "time": "22:20",
@@ -1076,220 +978,6 @@
       }
     },
     {
-      "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
-      "title": "Avengers: Doomsday",
-      "genre": "Acción, Aventura",
-      "poster": "posters/este-a6b41f2e-ff20-476c-851a-6161a5c19d65.jpg",
-      "trailer": "https://www.youtube.com/watch?v=jyoTi0gPgNY",
-      "summary": "La historia sigue al Doctor Doom emergiendo como la mayor amenaza del multiverso, poniendo en jaque a todas las realidades. Los Avengers, junto a los Cuatro Fantásticos y otros héroes clave, deberán unirse por primera vez a gran escala en un conflicto que prepara el terreno para el gran evento multiversal que culminará en 'Avengers: Secret Wars'.",
-      "metadata": {
-        "duration": 150,
-        "classification": "Apta + 12",
-        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
-        "directors": [],
-        "cast": [],
-        "releaseDate": "2026-12-16",
-        "originalTitle": "",
-        "language": ""
-      },
-      "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "22:00",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:20",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "14:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "16:40",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:35",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "22:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "22:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "14:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "16:40",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "19:35",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "22:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "22:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "14:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "16:40",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "19:35",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "22:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-04",
-          "time": "22:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "14:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "16:40",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "19:25",
-          "format": "2D Sub",
-          "room": "SALA 1"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "19:35",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "22:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "22:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "14:05",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "16:40",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "19:35",
-          "format": "3D Esp",
-          "room": "SALA 3"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "19:55",
-          "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "22:20",
-          "format": "4D Esp",
-          "room": "SALA 2"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "22:40",
-          "format": "2D Sub",
-          "room": "SALA 3"
-        }
-      ]
-    },
-    {
       "id": "este-a8a8895f-e578-4f61-b67b-92f163f68bca",
       "title": "Jumanji: En El Mundo Real",
       "genre": "Acción, Aventura",
@@ -1309,12 +997,6 @@
       "source": "este",
       "url": "https://www.cinesdeleste.com.uy/movie/a8a8895f-e578-4f61-b67b-92f163f68bca/jumanji-en-el-mundo-real",
       "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "22:10",
-          "format": "3D Esp",
-          "room": "SALA 1"
-        },
         {
           "date": "2027-01-02",
           "time": "14:00",
@@ -1438,84 +1120,204 @@
       ]
     },
     {
-      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
-      "title": "Duna: Parte Tres",
+      "id": "este-a6b41f2e-ff20-476c-851a-6161a5c19d65",
+      "title": "Avengers: Doomsday",
       "genre": "Acción, Aventura",
-      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
-      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
-      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
+      "poster": "posters/este-a6b41f2e-ff20-476c-851a-6161a5c19d65.jpg",
+      "trailer": "https://www.youtube.com/watch?v=jyoTi0gPgNY",
+      "summary": "La historia sigue al Doctor Doom emergiendo como la mayor amenaza del multiverso, poniendo en jaque a todas las realidades. Los Avengers, junto a los Cuatro Fantásticos y otros héroes clave, deberán unirse por primera vez a gran escala en un conflicto que prepara el terreno para el gran evento multiversal que culminará en 'Avengers: Secret Wars'.",
       "metadata": {
         "duration": 150,
         "classification": "Apta + 12",
         "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
         "directors": [],
         "cast": [],
-        "releaseDate": "2026-12-15",
+        "releaseDate": "2026-12-16",
         "originalTitle": "",
         "language": ""
       },
       "source": "este",
-      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
+      "url": "https://www.cinesdeleste.com.uy/movie/a6b41f2e-ff20-476c-851a-6161a5c19d65/avengers-doomsday",
       "sessions": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
+          "time": "14:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "16:40",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "19:25",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "19:35",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "22:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-02",
           "time": "22:40",
-          "format": "2D Esp",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:55",
           "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "23:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
+          "room": "SALA 3"
         },
         {
           "date": "2027-01-03",
-          "time": "19:55",
-          "format": "2D Sub",
-          "room": "SALA 4"
+          "time": "14:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
         },
         {
           "date": "2027-01-03",
-          "time": "23:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
+          "time": "16:40",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:25",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:35",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "22:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "22:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
         },
         {
           "date": "2027-01-04",
-          "time": "19:55",
-          "format": "2D Sub",
-          "room": "SALA 4"
+          "time": "14:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
         },
         {
           "date": "2027-01-04",
-          "time": "23:00",
-          "format": "2D Esp",
-          "room": "SALA 4"
+          "time": "16:40",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "19:25",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "19:35",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "22:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "22:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
         },
         {
           "date": "2027-01-05",
+          "time": "14:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "16:40",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "19:25",
+          "format": "2D Sub",
+          "room": "SALA 1"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "19:35",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "22:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "22:40",
+          "format": "2D Sub",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "14:05",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "16:40",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "19:35",
+          "format": "3D Esp",
+          "room": "SALA 3"
+        },
+        {
+          "date": "2027-01-06",
           "time": "19:55",
           "format": "2D Sub",
-          "room": "SALA 4"
-        },
-        {
-          "date": "2027-01-05",
-          "time": "23:00",
-          "format": "2D Esp",
           "room": "SALA 4"
         },
         {
           "date": "2027-01-06",
-          "time": "23:00",
+          "time": "22:20",
+          "format": "4D Esp",
+          "room": "SALA 2"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "22:40",
           "format": "2D Sub",
-          "room": "SALA 4"
+          "room": "SALA 3"
         }
       ]
     },
@@ -1643,6 +1445,82 @@
           "date": "2027-01-05",
           "time": "16:40",
           "format": "2D Esp",
+          "room": "SALA 4"
+        }
+      ]
+    },
+    {
+      "id": "este-6fec3ae4-f25b-4b62-9f85-49387892e1ef",
+      "title": "Duna: Parte Tres",
+      "genre": "Acción, Aventura",
+      "poster": "posters/este-6fec3ae4-f25b-4b62-9f85-49387892e1ef.jpg",
+      "trailer": "https://www.youtube.com/watch?v=QfA9qu0V6po",
+      "summary": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
+      "metadata": {
+        "duration": 150,
+        "classification": "Apta + 12",
+        "classificationDescription": "Apta para mayores de 12 años. Presentar cedula de identidad. Menores de 12 años deben de ser acompañados por su padre, madre o tutor.",
+        "directors": [],
+        "cast": [],
+        "releaseDate": "2026-12-15",
+        "originalTitle": "",
+        "language": ""
+      },
+      "source": "este",
+      "url": "https://www.cinesdeleste.com.uy/movie/6fec3ae4-f25b-4b62-9f85-49387892e1ef/duna-parte-tres",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "19:55",
+          "format": "2D Sub",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "23:00",
+          "format": "2D Esp",
+          "room": "SALA 4"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "23:00",
+          "format": "2D Sub",
           "room": "SALA 4"
         }
       ]
